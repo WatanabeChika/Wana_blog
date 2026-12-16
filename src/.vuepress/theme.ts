@@ -130,7 +130,10 @@ export default hopeTheme({
     tasklist: true,
     vPre: true,
     DANGEROUS_ALLOW_SCRIPT_EXECUTION: true,
-    DANGEROUS_SCRIPT_EXECUTION_ALLOWLIST: ['posts/life/yearly_report_2025.md'],
+    DANGEROUS_SCRIPT_EXECUTION_ALLOWLIST: [
+      'posts/life/yearly_report_2025.md',
+      'posts/life/yearly_report_2026.md',
+    ],
 
     // 在启用之前安装 chart.js
     // chart: true,
