@@ -18,6 +18,7 @@ index: false
 暂无，我会努力的:face_holding_back_tears:
 
 ### 游戏相关
+- [旮旯给木进阶之对照阅读法](game/gal_bilingual.md)
 - [完全体码丽丝，以碾压态势降临](game/ygomd_maliss_2.md)
 - [码丽丝，美丽而强大的电子界卡组](game/ygomd_maliss.md)
 - [雷迦利亚牌随身听，启动](game/ff15_radio.md)
