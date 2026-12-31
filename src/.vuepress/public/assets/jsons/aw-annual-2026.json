@@ -1,0 +1,6650 @@
+{
+  "year": 2026,
+  "dataCoverage": {
+    "generatedAt": "2027-01-01T00:01:26+08:00",
+    "latestActivityDate": "2026-12-31",
+    "latestBrowserDate": "2026-12-31",
+    "buckets": {
+      "window": {
+        "eventCount": 679998,
+        "latestEvent": "2027-01-01T00:00:00+08:00"
+      },
+      "afk": {
+        "eventCount": 38803,
+        "latestEvent": "2027-01-01T00:00:00+08:00"
+      },
+      "input": {
+        "eventCount": 1599920,
+        "latestEvent": "2027-01-01T00:00:00+08:00"
+      },
+      "web": {
+        "eventCount": 246033,
+        "latestEvent": "2027-01-01T00:00:00+08:00"
+      }
+    }
+  },
+  "overview": {
+    "totalActiveHours": 2711.6,
+    "totalPresses": 4444618,
+    "totalClicks": 2202322,
+    "mouseDistKm": 93.67,
+    "xyRatio": 1.41,
+    "scrollMeters": 139608.5,
+    "threeBodySets": 1.33,
+    "fingerLiftTons": 222.23,
+    "marathons": 2.22,
+    "everests": 15.78
+  },
+  "calendar": [
+    {
+      "date": "2026-01-01",
+      "activeHours": 10.57,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 4194,
+      "clicks": 14099,
+      "distMeters": 445.6,
+      "scrollMeters": 340.7,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-01-02",
+      "activeHours": 8.55,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 5449,
+      "clicks": 6327,
+      "distMeters": 239.7,
+      "scrollMeters": 278.5,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-01-03",
+      "activeHours": 10.04,
+      "topMacro": 4,
+      "topItem": "水源社区",
+      "presses": 8272,
+      "clicks": 6619,
+      "distMeters": 293.6,
+      "scrollMeters": 395.1,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-01-04",
+      "activeHours": 8.73,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 11797,
+      "clicks": 6633,
+      "distMeters": 307.3,
+      "scrollMeters": 477.9,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-01-05",
+      "activeHours": 7.1,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 5442,
+      "clicks": 4297,
+      "distMeters": 192.0,
+      "scrollMeters": 396.9,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-01-06",
+      "activeHours": 6.42,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 3218,
+      "clicks": 6469,
+      "distMeters": 209.0,
+      "scrollMeters": 276.4,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-01-07",
+      "activeHours": 6.22,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 3452,
+      "clicks": 3620,
+      "distMeters": 164.3,
+      "scrollMeters": 326.9,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-01-08",
+      "activeHours": 5.31,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 3880,
+      "clicks": 4348,
+      "distMeters": 176.4,
+      "scrollMeters": 263.3,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-01-09",
+      "activeHours": 8.21,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 4527,
+      "clicks": 6060,
+      "distMeters": 270.8,
+      "scrollMeters": 302.1,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-01-10",
+      "activeHours": 9.27,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 10875,
+      "clicks": 7571,
+      "distMeters": 296.6,
+      "scrollMeters": 365.0,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-11",
+      "activeHours": 8.37,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8801,
+      "clicks": 5360,
+      "distMeters": 248.3,
+      "scrollMeters": 468.1,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-01-12",
+      "activeHours": 7.23,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6277,
+      "clicks": 5004,
+      "distMeters": 233.0,
+      "scrollMeters": 497.5,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-01-13",
+      "activeHours": 9.25,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 13355,
+      "clicks": 9326,
+      "distMeters": 383.5,
+      "scrollMeters": 556.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-14",
+      "activeHours": 9.16,
+      "topMacro": 4,
+      "topItem": "雀魂麻將",
+      "presses": 3884,
+      "clicks": 7424,
+      "distMeters": 309.8,
+      "scrollMeters": 346.0,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-15",
+      "activeHours": 10.23,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 16292,
+      "clicks": 8840,
+      "distMeters": 369.1,
+      "scrollMeters": 719.9,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-01-16",
+      "activeHours": 4.49,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 1862,
+      "clicks": 4019,
+      "distMeters": 168.9,
+      "scrollMeters": 263.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-17",
+      "activeHours": 8.6,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 13724,
+      "clicks": 5451,
+      "distMeters": 246.2,
+      "scrollMeters": 395.8,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-01-18",
+      "activeHours": 11.22,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 22618,
+      "clicks": 11136,
+      "distMeters": 282.0,
+      "scrollMeters": 484.7,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-01-19",
+      "activeHours": 9.27,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 36037,
+      "clicks": 11395,
+      "distMeters": 126.5,
+      "scrollMeters": 228.0,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-01-20",
+      "activeHours": 10.99,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 28506,
+      "clicks": 15793,
+      "distMeters": 158.4,
+      "scrollMeters": 190.1,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-01-21",
+      "activeHours": 8.33,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 3785,
+      "clicks": 7048,
+      "distMeters": 282.1,
+      "scrollMeters": 430.2,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-01-22",
+      "activeHours": 9.03,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 26543,
+      "clicks": 5895,
+      "distMeters": 348.3,
+      "scrollMeters": 380.5,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-01-23",
+      "activeHours": 10.03,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 33060,
+      "clicks": 6250,
+      "distMeters": 376.7,
+      "scrollMeters": 450.4,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-01-24",
+      "activeHours": 10.21,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 109947,
+      "clicks": 13791,
+      "distMeters": 191.4,
+      "scrollMeters": 397.0,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-01-25",
+      "activeHours": 11.15,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 247139,
+      "clicks": 10898,
+      "distMeters": 117.8,
+      "scrollMeters": 285.8,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-01-26",
+      "activeHours": 9.52,
+      "topMacro": 7,
+      "topItem": "Gemini",
+      "presses": 16072,
+      "clicks": 7961,
+      "distMeters": 342.0,
+      "scrollMeters": 583.8,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-01-27",
+      "activeHours": 9.55,
+      "topMacro": 7,
+      "topItem": "耳虫日记",
+      "presses": 16089,
+      "clicks": 9355,
+      "distMeters": 391.2,
+      "scrollMeters": 594.6,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-01-28",
+      "activeHours": 10.13,
+      "topMacro": 7,
+      "topItem": "耳虫日记",
+      "presses": 16934,
+      "clicks": 8322,
+      "distMeters": 349.3,
+      "scrollMeters": 735.5,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-29",
+      "activeHours": 9.79,
+      "topMacro": 7,
+      "topItem": "耳虫日记",
+      "presses": 12602,
+      "clicks": 10736,
+      "distMeters": 392.9,
+      "scrollMeters": 666.1,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-01-30",
+      "activeHours": 8.52,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 29382,
+      "clicks": 6539,
+      "distMeters": 235.0,
+      "scrollMeters": 410.9,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-01-31",
+      "activeHours": 0.77,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 542,
+      "clicks": 422,
+      "distMeters": 19.1,
+      "scrollMeters": 57.3,
+      "maxTabs": 7
+    },
+    {
+      "date": "2026-02-01",
+      "activeHours": 3.64,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 3449,
+      "clicks": 2361,
+      "distMeters": 105.3,
+      "scrollMeters": 216.1,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-02-02",
+      "activeHours": 6.03,
+      "topMacro": 7,
+      "topItem": "耳虫日记",
+      "presses": 10053,
+      "clicks": 4249,
+      "distMeters": 195.9,
+      "scrollMeters": 376.9,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-02-03",
+      "activeHours": 6.92,
+      "topMacro": 1,
+      "topItem": "欧卡2",
+      "presses": 14859,
+      "clicks": 5853,
+      "distMeters": 280.0,
+      "scrollMeters": 339.5,
+      "maxTabs": 53
+    },
+    {
+      "date": "2026-02-04",
+      "activeHours": 4.77,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 4400,
+      "clicks": 3616,
+      "distMeters": 153.0,
+      "scrollMeters": 229.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-02-05",
+      "activeHours": 7.4,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 4206,
+      "clicks": 7084,
+      "distMeters": 242.5,
+      "scrollMeters": 242.7,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-02-06",
+      "activeHours": 6.16,
+      "topMacro": 4,
+      "topItem": "MDPro3",
+      "presses": 5750,
+      "clicks": 6865,
+      "distMeters": 242.8,
+      "scrollMeters": 201.3,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-02-07",
+      "activeHours": 3.59,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6694,
+      "clicks": 2667,
+      "distMeters": 124.2,
+      "scrollMeters": 221.8,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-02-08",
+      "activeHours": 2.43,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 869,
+      "clicks": 2456,
+      "distMeters": 87.4,
+      "scrollMeters": 156.6,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-02-09",
+      "activeHours": 5.83,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2911,
+      "clicks": 6327,
+      "distMeters": 245.3,
+      "scrollMeters": 327.4,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-02-10",
+      "activeHours": 6.07,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2739,
+      "clicks": 5388,
+      "distMeters": 214.2,
+      "scrollMeters": 312.9,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-02-11",
+      "activeHours": 3.01,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2497,
+      "clicks": 2804,
+      "distMeters": 112.6,
+      "scrollMeters": 166.5,
+      "maxTabs": 7
+    },
+    {
+      "date": "2026-02-12",
+      "activeHours": 4.71,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 4335,
+      "clicks": 5768,
+      "distMeters": 183.5,
+      "scrollMeters": 167.1,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-02-13",
+      "activeHours": 2.2,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2351,
+      "clicks": 1854,
+      "distMeters": 66.6,
+      "scrollMeters": 100.7,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-02-14",
+      "activeHours": 4.49,
+      "topMacro": 4,
+      "topItem": "Syncplay",
+      "presses": 23090,
+      "clicks": 2881,
+      "distMeters": 109.4,
+      "scrollMeters": 168.2,
+      "maxTabs": 7
+    },
+    {
+      "date": "2026-02-15",
+      "activeHours": 4.02,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 4763,
+      "clicks": 3639,
+      "distMeters": 139.9,
+      "scrollMeters": 198.7,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-02-16",
+      "activeHours": 5.28,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8668,
+      "clicks": 4904,
+      "distMeters": 219.2,
+      "scrollMeters": 410.3,
+      "maxTabs": 7
+    },
+    {
+      "date": "2026-02-17",
+      "activeHours": 3.72,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 3187,
+      "clicks": 3236,
+      "distMeters": 128.8,
+      "scrollMeters": 246.4,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-02-18",
+      "activeHours": 3.05,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 3629,
+      "clicks": 3159,
+      "distMeters": 104.0,
+      "scrollMeters": 156.1,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-02-19",
+      "activeHours": 2.88,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 1325,
+      "clicks": 2188,
+      "distMeters": 81.2,
+      "scrollMeters": 97.3,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-02-20",
+      "activeHours": 12.04,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 906,
+      "clicks": 533,
+      "distMeters": 30.8,
+      "scrollMeters": 76.0,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-02-21",
+      "activeHours": 11.39,
+      "topMacro": 4,
+      "topItem": "Danganronpa",
+      "presses": 3348,
+      "clicks": 1826,
+      "distMeters": 79.5,
+      "scrollMeters": 141.0,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-02-22",
+      "activeHours": 4.42,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 5831,
+      "clicks": 1825,
+      "distMeters": 84.5,
+      "scrollMeters": 204.9,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-02-23",
+      "activeHours": 2.85,
+      "topMacro": 1,
+      "topItem": "Syncplay",
+      "presses": 3552,
+      "clicks": 1915,
+      "distMeters": 84.8,
+      "scrollMeters": 140.2,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-02-24",
+      "activeHours": 1.55,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 578,
+      "clicks": 1555,
+      "distMeters": 62.9,
+      "scrollMeters": 115.2,
+      "maxTabs": 7
+    },
+    {
+      "date": "2026-02-25",
+      "activeHours": 3.84,
+      "topMacro": 8,
+      "topItem": "QQ",
+      "presses": 6785,
+      "clicks": 3041,
+      "distMeters": 141.1,
+      "scrollMeters": 312.3,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-02-26",
+      "activeHours": 7.19,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9781,
+      "clicks": 6051,
+      "distMeters": 251.7,
+      "scrollMeters": 477.5,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-02-27",
+      "activeHours": 2.54,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 1543,
+      "clicks": 2294,
+      "distMeters": 100.6,
+      "scrollMeters": 199.4,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-02-28",
+      "activeHours": 0.38,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 137,
+      "clicks": 535,
+      "distMeters": 18.7,
+      "scrollMeters": 75.3,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-03-01",
+      "activeHours": 9.33,
+      "topMacro": 5,
+      "topItem": "masterduel",
+      "presses": 7858,
+      "clicks": 7982,
+      "distMeters": 325.1,
+      "scrollMeters": 535.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-02",
+      "activeHours": 7.39,
+      "topMacro": 5,
+      "topItem": "mpv",
+      "presses": 8717,
+      "clicks": 6847,
+      "distMeters": 304.2,
+      "scrollMeters": 541.9,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-03-03",
+      "activeHours": 8.51,
+      "topMacro": 7,
+      "topItem": "哔哩哔哩",
+      "presses": 14025,
+      "clicks": 6481,
+      "distMeters": 287.6,
+      "scrollMeters": 586.1,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-03-04",
+      "activeHours": 8.23,
+      "topMacro": 6,
+      "topItem": "masterduel",
+      "presses": 11499,
+      "clicks": 7536,
+      "distMeters": 313.0,
+      "scrollMeters": 473.0,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-03-05",
+      "activeHours": 6.91,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 11764,
+      "clicks": 6268,
+      "distMeters": 268.1,
+      "scrollMeters": 321.3,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-03-06",
+      "activeHours": 7.16,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 5709,
+      "clicks": 6701,
+      "distMeters": 253.6,
+      "scrollMeters": 389.8,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-03-07",
+      "activeHours": 10.77,
+      "topMacro": 7,
+      "topItem": "masterduel",
+      "presses": 17768,
+      "clicks": 12267,
+      "distMeters": 484.4,
+      "scrollMeters": 634.6,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-03-08",
+      "activeHours": 10.98,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 18932,
+      "clicks": 8011,
+      "distMeters": 344.3,
+      "scrollMeters": 499.9,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-03-09",
+      "activeHours": 9.3,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 23130,
+      "clicks": 7893,
+      "distMeters": 339.6,
+      "scrollMeters": 578.5,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-03-10",
+      "activeHours": 8.33,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 5516,
+      "clicks": 11535,
+      "distMeters": 368.7,
+      "scrollMeters": 480.2,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-03-11",
+      "activeHours": 8.17,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 13185,
+      "clicks": 7292,
+      "distMeters": 323.9,
+      "scrollMeters": 652.6,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-12",
+      "activeHours": 7.22,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 16551,
+      "clicks": 7921,
+      "distMeters": 312.1,
+      "scrollMeters": 366.5,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-03-13",
+      "activeHours": 9.15,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 15760,
+      "clicks": 8704,
+      "distMeters": 358.2,
+      "scrollMeters": 550.5,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-03-14",
+      "activeHours": 10.47,
+      "topMacro": 6,
+      "topItem": "masterduel",
+      "presses": 19572,
+      "clicks": 10016,
+      "distMeters": 407.9,
+      "scrollMeters": 535.2,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-15",
+      "activeHours": 10.96,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 22756,
+      "clicks": 9699,
+      "distMeters": 404.1,
+      "scrollMeters": 613.4,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-03-16",
+      "activeHours": 10.21,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 20665,
+      "clicks": 8360,
+      "distMeters": 391.5,
+      "scrollMeters": 641.3,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-03-17",
+      "activeHours": 9.86,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 17194,
+      "clicks": 8087,
+      "distMeters": 364.7,
+      "scrollMeters": 661.8,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-18",
+      "activeHours": 9.41,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 16310,
+      "clicks": 8862,
+      "distMeters": 365.7,
+      "scrollMeters": 518.4,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-19",
+      "activeHours": 8.28,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 16925,
+      "clicks": 6880,
+      "distMeters": 285.6,
+      "scrollMeters": 417.9,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-03-20",
+      "activeHours": 9.07,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 22283,
+      "clicks": 5742,
+      "distMeters": 255.5,
+      "scrollMeters": 416.2,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-03-21",
+      "activeHours": 11.2,
+      "topMacro": 4,
+      "topItem": "Portal",
+      "presses": 40956,
+      "clicks": 8513,
+      "distMeters": 620.0,
+      "scrollMeters": 428.9,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-03-22",
+      "activeHours": 10.27,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 40602,
+      "clicks": 7818,
+      "distMeters": 461.0,
+      "scrollMeters": 556.3,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-03-23",
+      "activeHours": 8.47,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 19649,
+      "clicks": 4702,
+      "distMeters": 349.5,
+      "scrollMeters": 334.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-24",
+      "activeHours": 9.55,
+      "topMacro": 4,
+      "topItem": "Syncplay",
+      "presses": 29807,
+      "clicks": 7986,
+      "distMeters": 487.3,
+      "scrollMeters": 613.5,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-03-25",
+      "activeHours": 8.88,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 23118,
+      "clicks": 7527,
+      "distMeters": 470.6,
+      "scrollMeters": 613.0,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-03-26",
+      "activeHours": 6.23,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 15334,
+      "clicks": 5351,
+      "distMeters": 357.4,
+      "scrollMeters": 408.6,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-03-27",
+      "activeHours": 9.22,
+      "topMacro": 6,
+      "topItem": "Syncplay",
+      "presses": 18714,
+      "clicks": 6284,
+      "distMeters": 281.6,
+      "scrollMeters": 491.1,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-03-28",
+      "activeHours": 10.11,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 33461,
+      "clicks": 6332,
+      "distMeters": 365.8,
+      "scrollMeters": 481.9,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-29",
+      "activeHours": 12.27,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 45928,
+      "clicks": 10729,
+      "distMeters": 638.4,
+      "scrollMeters": 559.1,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-03-30",
+      "activeHours": 9.98,
+      "topMacro": 7,
+      "topItem": "ActivityWatch",
+      "presses": 17786,
+      "clicks": 8239,
+      "distMeters": 381.1,
+      "scrollMeters": 606.5,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-03-31",
+      "activeHours": 8.29,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6142,
+      "clicks": 6318,
+      "distMeters": 230.9,
+      "scrollMeters": 359.5,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-04-01",
+      "activeHours": 7.8,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 14198,
+      "clicks": 5477,
+      "distMeters": 269.1,
+      "scrollMeters": 652.9,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-02",
+      "activeHours": 9.95,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 21585,
+      "clicks": 6149,
+      "distMeters": 251.3,
+      "scrollMeters": 390.0,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-04-03",
+      "activeHours": 8.71,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 52061,
+      "clicks": 6261,
+      "distMeters": 344.1,
+      "scrollMeters": 412.3,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-04",
+      "activeHours": 9.98,
+      "topMacro": 4,
+      "topItem": "Portal",
+      "presses": 48075,
+      "clicks": 6401,
+      "distMeters": 621.0,
+      "scrollMeters": 418.2,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-04-05",
+      "activeHours": 8.93,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 26785,
+      "clicks": 5411,
+      "distMeters": 369.5,
+      "scrollMeters": 505.3,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-04-06",
+      "activeHours": 9.45,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 12990,
+      "clicks": 5403,
+      "distMeters": 228.6,
+      "scrollMeters": 407.4,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-07",
+      "activeHours": 9.39,
+      "topMacro": 4,
+      "topItem": "房产达人",
+      "presses": 16698,
+      "clicks": 9168,
+      "distMeters": 403.3,
+      "scrollMeters": 417.1,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-04-08",
+      "activeHours": 12.25,
+      "topMacro": 4,
+      "topItem": "房产达人",
+      "presses": 34654,
+      "clicks": 13935,
+      "distMeters": 624.0,
+      "scrollMeters": 590.4,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-04-09",
+      "activeHours": 8.06,
+      "topMacro": 6,
+      "topItem": "masterduel",
+      "presses": 10060,
+      "clicks": 6943,
+      "distMeters": 287.1,
+      "scrollMeters": 377.8,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-04-10",
+      "activeHours": 8.1,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 7378,
+      "clicks": 7957,
+      "distMeters": 314.1,
+      "scrollMeters": 508.9,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-04-11",
+      "activeHours": 8.76,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 6738,
+      "clicks": 7518,
+      "distMeters": 295.3,
+      "scrollMeters": 365.2,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-04-12",
+      "activeHours": 10.36,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 7858,
+      "clicks": 8673,
+      "distMeters": 346.0,
+      "scrollMeters": 419.2,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-04-13",
+      "activeHours": 8.84,
+      "topMacro": 4,
+      "topItem": "eBaseball™: PRO SPIRIT",
+      "presses": 14384,
+      "clicks": 9998,
+      "distMeters": 201.4,
+      "scrollMeters": 330.9,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-04-14",
+      "activeHours": 8.83,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 10375,
+      "clicks": 9241,
+      "distMeters": 315.4,
+      "scrollMeters": 633.9,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-04-15",
+      "activeHours": 7.08,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 6525,
+      "clicks": 7543,
+      "distMeters": 302.4,
+      "scrollMeters": 461.3,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-04-16",
+      "activeHours": 7.02,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 6173,
+      "clicks": 9010,
+      "distMeters": 326.7,
+      "scrollMeters": 397.6,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-04-17",
+      "activeHours": 7.11,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 6753,
+      "clicks": 6379,
+      "distMeters": 267.6,
+      "scrollMeters": 429.3,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-04-18",
+      "activeHours": 9.62,
+      "topMacro": 4,
+      "topItem": "Planet of Lana",
+      "presses": 115029,
+      "clicks": 5471,
+      "distMeters": 241.4,
+      "scrollMeters": 455.0,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-19",
+      "activeHours": 10.61,
+      "topMacro": 7,
+      "topItem": "mpv",
+      "presses": 74367,
+      "clicks": 6661,
+      "distMeters": 302.1,
+      "scrollMeters": 652.6,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-04-20",
+      "activeHours": 8.67,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 16687,
+      "clicks": 7429,
+      "distMeters": 346.6,
+      "scrollMeters": 799.6,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-04-21",
+      "activeHours": 9.14,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 15520,
+      "clicks": 9583,
+      "distMeters": 406.8,
+      "scrollMeters": 602.5,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-22",
+      "activeHours": 8.59,
+      "topMacro": 1,
+      "topItem": "QQ",
+      "presses": 15897,
+      "clicks": 8143,
+      "distMeters": 353.4,
+      "scrollMeters": 834.7,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-04-23",
+      "activeHours": 7.69,
+      "topMacro": 4,
+      "topItem": "eBaseball™: PRO SPIRIT",
+      "presses": 12383,
+      "clicks": 8331,
+      "distMeters": 263.6,
+      "scrollMeters": 371.4,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-04-24",
+      "activeHours": 8.31,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 24161,
+      "clicks": 8230,
+      "distMeters": 266.8,
+      "scrollMeters": 367.9,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-04-25",
+      "activeHours": 9.26,
+      "topMacro": 4,
+      "topItem": "eBaseball™: PRO SPIRIT",
+      "presses": 38402,
+      "clicks": 8085,
+      "distMeters": 274.5,
+      "scrollMeters": 476.0,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-04-26",
+      "activeHours": 10.66,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 33309,
+      "clicks": 9521,
+      "distMeters": 415.5,
+      "scrollMeters": 933.6,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-04-27",
+      "activeHours": 8.17,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 10369,
+      "clicks": 7288,
+      "distMeters": 300.3,
+      "scrollMeters": 501.7,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-04-28",
+      "activeHours": 9.95,
+      "topMacro": 3,
+      "topItem": "Word",
+      "presses": 20823,
+      "clicks": 9729,
+      "distMeters": 381.1,
+      "scrollMeters": 914.0,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-04-29",
+      "activeHours": 6.43,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6275,
+      "clicks": 6199,
+      "distMeters": 264.1,
+      "scrollMeters": 343.3,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-04-30",
+      "activeHours": 7.95,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 11609,
+      "clicks": 7871,
+      "distMeters": 327.4,
+      "scrollMeters": 449.5,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-05-01",
+      "activeHours": 3.96,
+      "topMacro": 4,
+      "topItem": "eBaseball™: PRO SPIRIT",
+      "presses": 6137,
+      "clicks": 3633,
+      "distMeters": 116.3,
+      "scrollMeters": 206.2,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-05-02",
+      "activeHours": 1.37,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 294,
+      "clicks": 649,
+      "distMeters": 39.2,
+      "scrollMeters": 65.8,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-05-03",
+      "activeHours": 0.03,
+      "topMacro": 1,
+      "topItem": "Windows",
+      "presses": 28,
+      "clicks": 33,
+      "distMeters": 1.1,
+      "scrollMeters": 0.1,
+      "maxTabs": 0
+    },
+    {
+      "date": "2026-05-05",
+      "activeHours": 0.75,
+      "topMacro": 8,
+      "topItem": "QQ",
+      "presses": 148,
+      "clicks": 291,
+      "distMeters": 18.5,
+      "scrollMeters": 12.8,
+      "maxTabs": 4
+    },
+    {
+      "date": "2026-05-06",
+      "activeHours": 6.07,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 5790,
+      "clicks": 4551,
+      "distMeters": 191.5,
+      "scrollMeters": 641.6,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-05-07",
+      "activeHours": 6.69,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 4866,
+      "clicks": 5776,
+      "distMeters": 241.2,
+      "scrollMeters": 515.4,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-05-08",
+      "activeHours": 7.53,
+      "topMacro": 6,
+      "topItem": "masterduel",
+      "presses": 4082,
+      "clicks": 6807,
+      "distMeters": 265.8,
+      "scrollMeters": 503.6,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-05-09",
+      "activeHours": 9.1,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 9929,
+      "clicks": 6713,
+      "distMeters": 262.9,
+      "scrollMeters": 621.9,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-10",
+      "activeHours": 9.48,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 12809,
+      "clicks": 9017,
+      "distMeters": 357.0,
+      "scrollMeters": 674.4,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-05-11",
+      "activeHours": 6.47,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 3592,
+      "clicks": 5257,
+      "distMeters": 207.7,
+      "scrollMeters": 351.3,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-05-12",
+      "activeHours": 9.6,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 5225,
+      "clicks": 5755,
+      "distMeters": 244.8,
+      "scrollMeters": 486.2,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-13",
+      "activeHours": 9.6,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 5509,
+      "clicks": 11248,
+      "distMeters": 543.2,
+      "scrollMeters": 421.2,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-05-14",
+      "activeHours": 7.15,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 3933,
+      "clicks": 6802,
+      "distMeters": 217.4,
+      "scrollMeters": 275.0,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-05-15",
+      "activeHours": 7.42,
+      "topMacro": 5,
+      "topItem": "mpv",
+      "presses": 7877,
+      "clicks": 4671,
+      "distMeters": 205.1,
+      "scrollMeters": 371.9,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-05-16",
+      "activeHours": 10.51,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 2971,
+      "clicks": 11929,
+      "distMeters": 650.0,
+      "scrollMeters": 439.4,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-05-17",
+      "activeHours": 10.67,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 3729,
+      "clicks": 10015,
+      "distMeters": 550.5,
+      "scrollMeters": 505.7,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-05-18",
+      "activeHours": 8.82,
+      "topMacro": 7,
+      "topItem": "哔哩哔哩",
+      "presses": 13781,
+      "clicks": 5841,
+      "distMeters": 264.1,
+      "scrollMeters": 623.5,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-05-19",
+      "activeHours": 10.74,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 13559,
+      "clicks": 7465,
+      "distMeters": 295.6,
+      "scrollMeters": 625.0,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-05-20",
+      "activeHours": 8.25,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 8764,
+      "clicks": 7000,
+      "distMeters": 250.2,
+      "scrollMeters": 809.1,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-05-21",
+      "activeHours": 8.6,
+      "topMacro": 1,
+      "topItem": "mpv",
+      "presses": 15500,
+      "clicks": 8291,
+      "distMeters": 324.7,
+      "scrollMeters": 691.5,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-05-22",
+      "activeHours": 9.1,
+      "topMacro": 7,
+      "topItem": "哔哩哔哩",
+      "presses": 13584,
+      "clicks": 8345,
+      "distMeters": 322.6,
+      "scrollMeters": 466.3,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-05-23",
+      "activeHours": 10.28,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 3853,
+      "clicks": 10137,
+      "distMeters": 543.6,
+      "scrollMeters": 460.6,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-05-24",
+      "activeHours": 11.56,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 4021,
+      "clicks": 14006,
+      "distMeters": 701.9,
+      "scrollMeters": 389.4,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-05-25",
+      "activeHours": 12.5,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 6790,
+      "clicks": 12994,
+      "distMeters": 624.4,
+      "scrollMeters": 464.6,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-05-26",
+      "activeHours": 10.96,
+      "topMacro": 1,
+      "topItem": "SJTU",
+      "presses": 17444,
+      "clicks": 7751,
+      "distMeters": 317.5,
+      "scrollMeters": 711.3,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-05-27",
+      "activeHours": 6.88,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8639,
+      "clicks": 5182,
+      "distMeters": 175.2,
+      "scrollMeters": 429.4,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-28",
+      "activeHours": 7.7,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9430,
+      "clicks": 5359,
+      "distMeters": 228.2,
+      "scrollMeters": 371.4,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-29",
+      "activeHours": 8.93,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 19202,
+      "clicks": 7243,
+      "distMeters": 310.0,
+      "scrollMeters": 460.3,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-30",
+      "activeHours": 9.66,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 22604,
+      "clicks": 7341,
+      "distMeters": 304.6,
+      "scrollMeters": 542.8,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-05-31",
+      "activeHours": 11.63,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 5443,
+      "clicks": 14542,
+      "distMeters": 672.4,
+      "scrollMeters": 486.1,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-06-01",
+      "activeHours": 9.9,
+      "topMacro": 1,
+      "topItem": "mpv",
+      "presses": 8787,
+      "clicks": 7126,
+      "distMeters": 306.9,
+      "scrollMeters": 488.0,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-06-02",
+      "activeHours": 11.84,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 5028,
+      "clicks": 8876,
+      "distMeters": 409.8,
+      "scrollMeters": 379.7,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-06-03",
+      "activeHours": 10.05,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 5640,
+      "clicks": 9709,
+      "distMeters": 426.0,
+      "scrollMeters": 444.3,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-06-04",
+      "activeHours": 9.56,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 6080,
+      "clicks": 7460,
+      "distMeters": 279.6,
+      "scrollMeters": 393.6,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-05",
+      "activeHours": 7.85,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9202,
+      "clicks": 4872,
+      "distMeters": 195.2,
+      "scrollMeters": 411.0,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-06-06",
+      "activeHours": 11.33,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 4740,
+      "clicks": 13860,
+      "distMeters": 724.9,
+      "scrollMeters": 476.7,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-06-07",
+      "activeHours": 14.01,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 2726,
+      "clicks": 22085,
+      "distMeters": 1158.3,
+      "scrollMeters": 519.2,
+      "maxTabs": 5
+    },
+    {
+      "date": "2026-06-08",
+      "activeHours": 9.71,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8615,
+      "clicks": 6470,
+      "distMeters": 258.8,
+      "scrollMeters": 423.5,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-09",
+      "activeHours": 10.51,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 7089,
+      "clicks": 6011,
+      "distMeters": 240.8,
+      "scrollMeters": 408.4,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-06-10",
+      "activeHours": 8.39,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 11530,
+      "clicks": 6790,
+      "distMeters": 242.8,
+      "scrollMeters": 413.8,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-11",
+      "activeHours": 9.35,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9271,
+      "clicks": 6873,
+      "distMeters": 269.8,
+      "scrollMeters": 419.8,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-12",
+      "activeHours": 8.28,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 4135,
+      "clicks": 6408,
+      "distMeters": 287.9,
+      "scrollMeters": 470.8,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-13",
+      "activeHours": 9.69,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 9555,
+      "clicks": 8687,
+      "distMeters": 310.5,
+      "scrollMeters": 416.8,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-06-14",
+      "activeHours": 7.75,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6417,
+      "clicks": 7311,
+      "distMeters": 256.5,
+      "scrollMeters": 318.4,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-06-15",
+      "activeHours": 10.14,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 9507,
+      "clicks": 8774,
+      "distMeters": 345.8,
+      "scrollMeters": 515.4,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-06-16",
+      "activeHours": 10.06,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 10997,
+      "clicks": 8364,
+      "distMeters": 288.7,
+      "scrollMeters": 398.6,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-06-17",
+      "activeHours": 9.54,
+      "topMacro": 2,
+      "topItem": "哔哩哔哩",
+      "presses": 7591,
+      "clicks": 5730,
+      "distMeters": 249.8,
+      "scrollMeters": 423.8,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-06-18",
+      "activeHours": 9.55,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9010,
+      "clicks": 6158,
+      "distMeters": 252.3,
+      "scrollMeters": 446.2,
+      "maxTabs": 12
+    },
+    {
+      "date": "2026-06-19",
+      "activeHours": 10.0,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 21680,
+      "clicks": 8214,
+      "distMeters": 324.5,
+      "scrollMeters": 509.5,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-06-20",
+      "activeHours": 9.6,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 12004,
+      "clicks": 7026,
+      "distMeters": 307.9,
+      "scrollMeters": 475.8,
+      "maxTabs": 10
+    },
+    {
+      "date": "2026-06-21",
+      "activeHours": 12.18,
+      "topMacro": 1,
+      "topItem": ".jpg",
+      "presses": 10688,
+      "clicks": 13798,
+      "distMeters": 351.0,
+      "scrollMeters": 428.6,
+      "maxTabs": 9
+    },
+    {
+      "date": "2026-06-22",
+      "activeHours": 9.03,
+      "topMacro": 1,
+      "topItem": "QQ",
+      "presses": 10487,
+      "clicks": 4909,
+      "distMeters": 192.7,
+      "scrollMeters": 440.4,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-06-23",
+      "activeHours": 3.57,
+      "topMacro": 4,
+      "topItem": "mpv",
+      "presses": 4197,
+      "clicks": 2298,
+      "distMeters": 87.8,
+      "scrollMeters": 190.2,
+      "maxTabs": 6
+    },
+    {
+      "date": "2026-06-24",
+      "activeHours": 1.68,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 1027,
+      "clicks": 1177,
+      "distMeters": 65.0,
+      "scrollMeters": 174.1,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-06-25",
+      "activeHours": 3.3,
+      "topMacro": 4,
+      "topItem": "节奏天国",
+      "presses": 33250,
+      "clicks": 572,
+      "distMeters": 37.2,
+      "scrollMeters": 46.5,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-06-26",
+      "activeHours": 2.8,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 653,
+      "clicks": 1167,
+      "distMeters": 74.9,
+      "scrollMeters": 142.0,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-06-27",
+      "activeHours": 0.95,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 270,
+      "clicks": 1171,
+      "distMeters": 42.8,
+      "scrollMeters": 43.9,
+      "maxTabs": 4
+    },
+    {
+      "date": "2026-06-28",
+      "activeHours": 4.65,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 13261,
+      "clicks": 2694,
+      "distMeters": 126.1,
+      "scrollMeters": 205.7,
+      "maxTabs": 8
+    },
+    {
+      "date": "2026-06-29",
+      "activeHours": 7.56,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 5070,
+      "clicks": 4905,
+      "distMeters": 198.8,
+      "scrollMeters": 405.0,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-06-30",
+      "activeHours": 9.19,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 11521,
+      "clicks": 7441,
+      "distMeters": 302.6,
+      "scrollMeters": 597.5,
+      "maxTabs": 11
+    },
+    {
+      "date": "2026-07-01",
+      "activeHours": 8.96,
+      "topMacro": 1,
+      "topItem": "mpv",
+      "presses": 11253,
+      "clicks": 5554,
+      "distMeters": 248.2,
+      "scrollMeters": 474.2,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-07-02",
+      "activeHours": 10.02,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 12768,
+      "clicks": 5564,
+      "distMeters": 273.1,
+      "scrollMeters": 571.2,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-07-03",
+      "activeHours": 10.05,
+      "topMacro": 8,
+      "topItem": "哔哩哔哩",
+      "presses": 14487,
+      "clicks": 7065,
+      "distMeters": 313.0,
+      "scrollMeters": 643.5,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-07-04",
+      "activeHours": 10.46,
+      "topMacro": 4,
+      "topItem": "Celeste",
+      "presses": 68456,
+      "clicks": 5901,
+      "distMeters": 259.2,
+      "scrollMeters": 332.5,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-07-05",
+      "activeHours": 9.65,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 38423,
+      "clicks": 7495,
+      "distMeters": 253.4,
+      "scrollMeters": 339.8,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-07-06",
+      "activeHours": 9.09,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 15286,
+      "clicks": 6397,
+      "distMeters": 309.6,
+      "scrollMeters": 736.5,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-07-07",
+      "activeHours": 8.81,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 10843,
+      "clicks": 4517,
+      "distMeters": 213.0,
+      "scrollMeters": 638.4,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-07-08",
+      "activeHours": 9.9,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 14750,
+      "clicks": 6556,
+      "distMeters": 297.4,
+      "scrollMeters": 738.2,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-07-09",
+      "activeHours": 10.14,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 12048,
+      "clicks": 7016,
+      "distMeters": 368.2,
+      "scrollMeters": 831.0,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-07-10",
+      "activeHours": 10.43,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 23562,
+      "clicks": 7726,
+      "distMeters": 311.5,
+      "scrollMeters": 667.3,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-07-11",
+      "activeHours": 10.41,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 22146,
+      "clicks": 7010,
+      "distMeters": 267.3,
+      "scrollMeters": 589.4,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-07-12",
+      "activeHours": 10.8,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 35131,
+      "clicks": 6851,
+      "distMeters": 262.6,
+      "scrollMeters": 551.4,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-07-13",
+      "activeHours": 10.96,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 17263,
+      "clicks": 7738,
+      "distMeters": 324.1,
+      "scrollMeters": 612.6,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-07-14",
+      "activeHours": 9.79,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 18847,
+      "clicks": 6088,
+      "distMeters": 256.8,
+      "scrollMeters": 439.4,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-07-15",
+      "activeHours": 9.73,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 16469,
+      "clicks": 6064,
+      "distMeters": 282.3,
+      "scrollMeters": 532.7,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-07-16",
+      "activeHours": 8.83,
+      "topMacro": 1,
+      "topItem": ".jpg",
+      "presses": 6023,
+      "clicks": 5306,
+      "distMeters": 208.7,
+      "scrollMeters": 490.0,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-07-17",
+      "activeHours": 9.06,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 19401,
+      "clicks": 6531,
+      "distMeters": 298.6,
+      "scrollMeters": 747.4,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-07-18",
+      "activeHours": 10.25,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 10791,
+      "clicks": 10051,
+      "distMeters": 325.5,
+      "scrollMeters": 501.5,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-07-19",
+      "activeHours": 9.85,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 7507,
+      "clicks": 8181,
+      "distMeters": 324.7,
+      "scrollMeters": 543.1,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-07-20",
+      "activeHours": 9.46,
+      "topMacro": 2,
+      "topItem": ".jpg",
+      "presses": 10064,
+      "clicks": 6206,
+      "distMeters": 251.7,
+      "scrollMeters": 500.4,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-07-21",
+      "activeHours": 9.21,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 9704,
+      "clicks": 5426,
+      "distMeters": 234.1,
+      "scrollMeters": 586.6,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-07-22",
+      "activeHours": 8.78,
+      "topMacro": 2,
+      "topItem": ".jpg",
+      "presses": 12469,
+      "clicks": 5525,
+      "distMeters": 231.3,
+      "scrollMeters": 418.0,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-07-23",
+      "activeHours": 9.07,
+      "topMacro": 2,
+      "topItem": ".jpg",
+      "presses": 13810,
+      "clicks": 4752,
+      "distMeters": 216.6,
+      "scrollMeters": 509.0,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-07-24",
+      "activeHours": 9.94,
+      "topMacro": 2,
+      "topItem": ".jpg",
+      "presses": 10319,
+      "clicks": 6139,
+      "distMeters": 271.0,
+      "scrollMeters": 517.8,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-07-25",
+      "activeHours": 9.25,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 9344,
+      "clicks": 8947,
+      "distMeters": 356.7,
+      "scrollMeters": 369.5,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-07-26",
+      "activeHours": 8.0,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 16357,
+      "clicks": 7168,
+      "distMeters": 196.4,
+      "scrollMeters": 270.6,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-07-27",
+      "activeHours": 8.44,
+      "topMacro": 2,
+      "topItem": "哔哩哔哩",
+      "presses": 7022,
+      "clicks": 3837,
+      "distMeters": 184.6,
+      "scrollMeters": 342.6,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-07-28",
+      "activeHours": 2.82,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 3599,
+      "clicks": 1989,
+      "distMeters": 66.3,
+      "scrollMeters": 104.4,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-07-29",
+      "activeHours": 0.5,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 339,
+      "clicks": 562,
+      "distMeters": 18.4,
+      "scrollMeters": 39.7,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-07-30",
+      "activeHours": 4.41,
+      "topMacro": 4,
+      "topItem": "双影奇境",
+      "presses": 1464,
+      "clicks": 1942,
+      "distMeters": 74.2,
+      "scrollMeters": 116.4,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-07-31",
+      "activeHours": 2.06,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2272,
+      "clicks": 1966,
+      "distMeters": 68.9,
+      "scrollMeters": 105.1,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-08-01",
+      "activeHours": 1.69,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 731,
+      "clicks": 852,
+      "distMeters": 36.9,
+      "scrollMeters": 81.5,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-08-02",
+      "activeHours": 3.09,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 8056,
+      "clicks": 2528,
+      "distMeters": 107.7,
+      "scrollMeters": 135.4,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-03",
+      "activeHours": 2.26,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 2118,
+      "clicks": 2660,
+      "distMeters": 104.9,
+      "scrollMeters": 144.2,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-08-04",
+      "activeHours": 6.97,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 9678,
+      "clicks": 4893,
+      "distMeters": 201.5,
+      "scrollMeters": 331.3,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-05",
+      "activeHours": 2.15,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 1292,
+      "clicks": 1754,
+      "distMeters": 62.6,
+      "scrollMeters": 94.9,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-08-06",
+      "activeHours": 3.63,
+      "topMacro": 3,
+      "topItem": "PowerPoint",
+      "presses": 5367,
+      "clicks": 4104,
+      "distMeters": 137.4,
+      "scrollMeters": 286.0,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-07",
+      "activeHours": 2.25,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 1369,
+      "clicks": 2061,
+      "distMeters": 74.0,
+      "scrollMeters": 74.1,
+      "maxTabs": 17
+    },
+    {
+      "date": "2026-08-08",
+      "activeHours": 3.27,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2541,
+      "clicks": 3759,
+      "distMeters": 140.7,
+      "scrollMeters": 155.5,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-08-09",
+      "activeHours": 8.32,
+      "topMacro": 4,
+      "topItem": "Syncplay",
+      "presses": 25372,
+      "clicks": 4813,
+      "distMeters": 179.0,
+      "scrollMeters": 158.1,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-08-10",
+      "activeHours": 1.37,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 1560,
+      "clicks": 1567,
+      "distMeters": 58.3,
+      "scrollMeters": 87.5,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-11",
+      "activeHours": 6.28,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 11944,
+      "clicks": 4517,
+      "distMeters": 194.5,
+      "scrollMeters": 533.0,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-08-12",
+      "activeHours": 4.46,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 3262,
+      "clicks": 2573,
+      "distMeters": 115.1,
+      "scrollMeters": 134.5,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-08-13",
+      "activeHours": 6.71,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 11968,
+      "clicks": 7113,
+      "distMeters": 269.9,
+      "scrollMeters": 652.3,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-08-14",
+      "activeHours": 3.4,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2528,
+      "clicks": 2638,
+      "distMeters": 100.4,
+      "scrollMeters": 139.4,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-08-15",
+      "activeHours": 3.64,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2050,
+      "clicks": 3407,
+      "distMeters": 121.8,
+      "scrollMeters": 172.7,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-16",
+      "activeHours": 4.28,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2606,
+      "clicks": 4359,
+      "distMeters": 149.7,
+      "scrollMeters": 166.7,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-08-17",
+      "activeHours": 4.58,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 4156,
+      "clicks": 2788,
+      "distMeters": 130.3,
+      "scrollMeters": 149.6,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-08-18",
+      "activeHours": 2.31,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 1512,
+      "clicks": 3263,
+      "distMeters": 118.2,
+      "scrollMeters": 71.6,
+      "maxTabs": 18
+    },
+    {
+      "date": "2026-08-19",
+      "activeHours": 0.56,
+      "topMacro": 8,
+      "topItem": "QQ",
+      "presses": 749,
+      "clicks": 686,
+      "distMeters": 28.5,
+      "scrollMeters": 57.9,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-08-20",
+      "activeHours": 8.27,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 8241,
+      "clicks": 8394,
+      "distMeters": 278.7,
+      "scrollMeters": 310.2,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-08-21",
+      "activeHours": 5.45,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 5702,
+      "clicks": 4455,
+      "distMeters": 185.8,
+      "scrollMeters": 208.1,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-08-22",
+      "activeHours": 2.92,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 5478,
+      "clicks": 1511,
+      "distMeters": 68.0,
+      "scrollMeters": 83.3,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-08-23",
+      "activeHours": 3.76,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 587,
+      "clicks": 4041,
+      "distMeters": 171.6,
+      "scrollMeters": 119.1,
+      "maxTabs": 14
+    },
+    {
+      "date": "2026-08-24",
+      "activeHours": 2.79,
+      "topMacro": 1,
+      "topItem": "masterduel",
+      "presses": 4053,
+      "clicks": 4692,
+      "distMeters": 194.0,
+      "scrollMeters": 219.3,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-08-25",
+      "activeHours": 3.28,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 4140,
+      "clicks": 4043,
+      "distMeters": 157.4,
+      "scrollMeters": 199.1,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-08-26",
+      "activeHours": 5.16,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 6244,
+      "clicks": 4983,
+      "distMeters": 220.8,
+      "scrollMeters": 325.7,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-27",
+      "activeHours": 2.23,
+      "topMacro": 4,
+      "topItem": "雀魂麻將",
+      "presses": 1144,
+      "clicks": 3535,
+      "distMeters": 155.5,
+      "scrollMeters": 128.9,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-08-28",
+      "activeHours": 4.26,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 5535,
+      "clicks": 4464,
+      "distMeters": 184.8,
+      "scrollMeters": 259.5,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-08-29",
+      "activeHours": 3.53,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8186,
+      "clicks": 2664,
+      "distMeters": 106.8,
+      "scrollMeters": 107.6,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-08-30",
+      "activeHours": 3.17,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 4350,
+      "clicks": 2967,
+      "distMeters": 110.3,
+      "scrollMeters": 186.1,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-08-31",
+      "activeHours": 1.01,
+      "topMacro": 5,
+      "topItem": "masterduel",
+      "presses": 242,
+      "clicks": 1106,
+      "distMeters": 35.0,
+      "scrollMeters": 18.4,
+      "maxTabs": 13
+    },
+    {
+      "date": "2026-09-01",
+      "activeHours": 3.47,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2713,
+      "clicks": 3403,
+      "distMeters": 123.5,
+      "scrollMeters": 133.1,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-09-02",
+      "activeHours": 3.08,
+      "topMacro": 5,
+      "topItem": "mpv",
+      "presses": 2318,
+      "clicks": 1989,
+      "distMeters": 83.5,
+      "scrollMeters": 104.8,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-09-03",
+      "activeHours": 3.53,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 3918,
+      "clicks": 2534,
+      "distMeters": 110.4,
+      "scrollMeters": 202.0,
+      "maxTabs": 15
+    },
+    {
+      "date": "2026-09-04",
+      "activeHours": 5.89,
+      "topMacro": 1,
+      "topItem": "masterduel",
+      "presses": 6759,
+      "clicks": 6489,
+      "distMeters": 259.4,
+      "scrollMeters": 350.0,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-09-05",
+      "activeHours": 6.01,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 7388,
+      "clicks": 4457,
+      "distMeters": 178.3,
+      "scrollMeters": 272.9,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-09-06",
+      "activeHours": 4.58,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 3440,
+      "clicks": 3185,
+      "distMeters": 132.1,
+      "scrollMeters": 211.8,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-09-07",
+      "activeHours": 2.59,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2939,
+      "clicks": 1550,
+      "distMeters": 71.6,
+      "scrollMeters": 105.5,
+      "maxTabs": 16
+    },
+    {
+      "date": "2026-09-08",
+      "activeHours": 7.3,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 5005,
+      "clicks": 5474,
+      "distMeters": 197.0,
+      "scrollMeters": 287.8,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-09-09",
+      "activeHours": 9.39,
+      "topMacro": 1,
+      "topItem": "PowerPoint",
+      "presses": 14082,
+      "clicks": 7503,
+      "distMeters": 256.2,
+      "scrollMeters": 389.2,
+      "maxTabs": 27
+    },
+    {
+      "date": "2026-09-10",
+      "activeHours": 7.91,
+      "topMacro": 1,
+      "topItem": "QQ",
+      "presses": 13357,
+      "clicks": 4373,
+      "distMeters": 191.5,
+      "scrollMeters": 308.1,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-09-11",
+      "activeHours": 10.02,
+      "topMacro": 4,
+      "topItem": "文字遊戲",
+      "presses": 52921,
+      "clicks": 4718,
+      "distMeters": 204.5,
+      "scrollMeters": 300.9,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-09-12",
+      "activeHours": 10.39,
+      "topMacro": 4,
+      "topItem": "文明VI",
+      "presses": 5561,
+      "clicks": 12844,
+      "distMeters": 660.6,
+      "scrollMeters": 594.1,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-09-13",
+      "activeHours": 10.38,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 34694,
+      "clicks": 6458,
+      "distMeters": 302.6,
+      "scrollMeters": 407.7,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-09-14",
+      "activeHours": 8.7,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 6398,
+      "clicks": 4562,
+      "distMeters": 185.0,
+      "scrollMeters": 308.7,
+      "maxTabs": 26
+    },
+    {
+      "date": "2026-09-15",
+      "activeHours": 9.39,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 15528,
+      "clicks": 4268,
+      "distMeters": 210.9,
+      "scrollMeters": 505.2,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-09-16",
+      "activeHours": 9.32,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 15609,
+      "clicks": 4839,
+      "distMeters": 219.7,
+      "scrollMeters": 555.9,
+      "maxTabs": 28
+    },
+    {
+      "date": "2026-09-17",
+      "activeHours": 6.66,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 14957,
+      "clicks": 3563,
+      "distMeters": 153.8,
+      "scrollMeters": 354.4,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-09-18",
+      "activeHours": 8.58,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 13585,
+      "clicks": 6010,
+      "distMeters": 258.6,
+      "scrollMeters": 526.3,
+      "maxTabs": 30
+    },
+    {
+      "date": "2026-09-19",
+      "activeHours": 8.9,
+      "topMacro": 4,
+      "topItem": "Human: Fall Flat",
+      "presses": 50186,
+      "clicks": 7390,
+      "distMeters": 365.6,
+      "scrollMeters": 419.2,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-09-20",
+      "activeHours": 8.89,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 15186,
+      "clicks": 4783,
+      "distMeters": 205.6,
+      "scrollMeters": 502.2,
+      "maxTabs": 28
+    },
+    {
+      "date": "2026-09-21",
+      "activeHours": 9.48,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 10742,
+      "clicks": 5306,
+      "distMeters": 227.7,
+      "scrollMeters": 469.4,
+      "maxTabs": 26
+    },
+    {
+      "date": "2026-09-22",
+      "activeHours": 10.23,
+      "topMacro": 1,
+      "topItem": "QQ",
+      "presses": 11956,
+      "clicks": 5627,
+      "distMeters": 247.2,
+      "scrollMeters": 518.5,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-09-23",
+      "activeHours": 8.78,
+      "topMacro": 1,
+      "topItem": "mpv",
+      "presses": 7522,
+      "clicks": 3302,
+      "distMeters": 146.8,
+      "scrollMeters": 320.3,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-09-24",
+      "activeHours": 5.08,
+      "topMacro": 1,
+      "topItem": "masterduel",
+      "presses": 5769,
+      "clicks": 4514,
+      "distMeters": 187.2,
+      "scrollMeters": 303.4,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-09-25",
+      "activeHours": 5.09,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 8445,
+      "clicks": 2642,
+      "distMeters": 105.9,
+      "scrollMeters": 224.4,
+      "maxTabs": 19
+    },
+    {
+      "date": "2026-09-26",
+      "activeHours": 6.48,
+      "topMacro": 4,
+      "topItem": "奥日2",
+      "presses": 4308,
+      "clicks": 3168,
+      "distMeters": 142.4,
+      "scrollMeters": 229.2,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-09-27",
+      "activeHours": 5.68,
+      "topMacro": 4,
+      "topItem": "奥日2",
+      "presses": 2874,
+      "clicks": 2591,
+      "distMeters": 130.4,
+      "scrollMeters": 173.6,
+      "maxTabs": 26
+    },
+    {
+      "date": "2026-09-28",
+      "activeHours": 6.15,
+      "topMacro": 4,
+      "topItem": "奥日2",
+      "presses": 2890,
+      "clicks": 3600,
+      "distMeters": 160.6,
+      "scrollMeters": 191.4,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-09-29",
+      "activeHours": 4.25,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 4025,
+      "clicks": 2740,
+      "distMeters": 126.3,
+      "scrollMeters": 207.6,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-09-30",
+      "activeHours": 3.81,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 778,
+      "clicks": 2696,
+      "distMeters": 106.4,
+      "scrollMeters": 122.6,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-10-01",
+      "activeHours": 5.16,
+      "topMacro": 6,
+      "topItem": "哔哩哔哩",
+      "presses": 2260,
+      "clicks": 3213,
+      "distMeters": 135.0,
+      "scrollMeters": 219.4,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-10-02",
+      "activeHours": 5.64,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 3652,
+      "clicks": 2951,
+      "distMeters": 141.0,
+      "scrollMeters": 216.4,
+      "maxTabs": 25
+    },
+    {
+      "date": "2026-10-03",
+      "activeHours": 4.5,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 1239,
+      "clicks": 3253,
+      "distMeters": 144.1,
+      "scrollMeters": 122.4,
+      "maxTabs": 21
+    },
+    {
+      "date": "2026-10-04",
+      "activeHours": 5.35,
+      "topMacro": 4,
+      "topItem": "欧卡2",
+      "presses": 9480,
+      "clicks": 1971,
+      "distMeters": 92.9,
+      "scrollMeters": 154.4,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-10-05",
+      "activeHours": 2.95,
+      "topMacro": 6,
+      "topItem": "mpv",
+      "presses": 1522,
+      "clicks": 2437,
+      "distMeters": 101.8,
+      "scrollMeters": 101.5,
+      "maxTabs": 20
+    },
+    {
+      "date": "2026-10-06",
+      "activeHours": 3.1,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 7644,
+      "clicks": 2409,
+      "distMeters": 98.0,
+      "scrollMeters": 124.4,
+      "maxTabs": 29
+    },
+    {
+      "date": "2026-10-07",
+      "activeHours": 4.82,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 4161,
+      "clicks": 4633,
+      "distMeters": 190.6,
+      "scrollMeters": 287.9,
+      "maxTabs": 29
+    },
+    {
+      "date": "2026-10-08",
+      "activeHours": 9.7,
+      "topMacro": 7,
+      "topItem": "VMware",
+      "presses": 11638,
+      "clicks": 7060,
+      "distMeters": 288.1,
+      "scrollMeters": 500.3,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-10-09",
+      "activeHours": 10.45,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 20471,
+      "clicks": 7086,
+      "distMeters": 331.1,
+      "scrollMeters": 893.6,
+      "maxTabs": 24
+    },
+    {
+      "date": "2026-10-10",
+      "activeHours": 11.87,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 15895,
+      "clicks": 9535,
+      "distMeters": 387.2,
+      "scrollMeters": 617.1,
+      "maxTabs": 23
+    },
+    {
+      "date": "2026-10-11",
+      "activeHours": 8.5,
+      "topMacro": 6,
+      "topItem": "哔哩哔哩",
+      "presses": 6589,
+      "clicks": 5099,
+      "distMeters": 210.4,
+      "scrollMeters": 340.7,
+      "maxTabs": 26
+    },
+    {
+      "date": "2026-10-12",
+      "activeHours": 8.53,
+      "topMacro": 1,
+      "topItem": "VMware",
+      "presses": 9891,
+      "clicks": 4851,
+      "distMeters": 221.2,
+      "scrollMeters": 377.0,
+      "maxTabs": 22
+    },
+    {
+      "date": "2026-10-13",
+      "activeHours": 11.57,
+      "topMacro": 1,
+      "topItem": "Iron Nest",
+      "presses": 27552,
+      "clicks": 7446,
+      "distMeters": 348.1,
+      "scrollMeters": 557.4,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-10-14",
+      "activeHours": 9.47,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 16370,
+      "clicks": 7269,
+      "distMeters": 324.5,
+      "scrollMeters": 805.3,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-10-15",
+      "activeHours": 5.7,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 14105,
+      "clicks": 4491,
+      "distMeters": 207.0,
+      "scrollMeters": 443.8,
+      "maxTabs": 31
+    },
+    {
+      "date": "2026-10-16",
+      "activeHours": 1.81,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 2922,
+      "clicks": 1258,
+      "distMeters": 58.9,
+      "scrollMeters": 54.4,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-10-17",
+      "activeHours": 4.94,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 2137,
+      "clicks": 2835,
+      "distMeters": 134.4,
+      "scrollMeters": 145.3,
+      "maxTabs": 32
+    },
+    {
+      "date": "2026-10-18",
+      "activeHours": 3.64,
+      "topMacro": 2,
+      "topItem": "水源社区",
+      "presses": 1193,
+      "clicks": 3221,
+      "distMeters": 125.1,
+      "scrollMeters": 259.1,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-10-19",
+      "activeHours": 7.8,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 12633,
+      "clicks": 5990,
+      "distMeters": 286.3,
+      "scrollMeters": 720.6,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-10-20",
+      "activeHours": 9.44,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 13430,
+      "clicks": 7203,
+      "distMeters": 321.5,
+      "scrollMeters": 629.6,
+      "maxTabs": 38
+    },
+    {
+      "date": "2026-10-21",
+      "activeHours": 7.01,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 10257,
+      "clicks": 4200,
+      "distMeters": 209.4,
+      "scrollMeters": 585.0,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-10-22",
+      "activeHours": 7.16,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 12399,
+      "clicks": 4469,
+      "distMeters": 222.9,
+      "scrollMeters": 536.2,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-10-23",
+      "activeHours": 6.74,
+      "topMacro": 1,
+      "topItem": "masterduel",
+      "presses": 7300,
+      "clicks": 6077,
+      "distMeters": 243.0,
+      "scrollMeters": 448.8,
+      "maxTabs": 40
+    },
+    {
+      "date": "2026-10-24",
+      "activeHours": 4.67,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 4373,
+      "clicks": 3164,
+      "distMeters": 156.7,
+      "scrollMeters": 260.9,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-10-25",
+      "activeHours": 4.3,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 1844,
+      "clicks": 4040,
+      "distMeters": 170.8,
+      "scrollMeters": 241.7,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-10-26",
+      "activeHours": 8.74,
+      "topMacro": 7,
+      "topItem": "ActivityWatch",
+      "presses": 16197,
+      "clicks": 6224,
+      "distMeters": 328.5,
+      "scrollMeters": 794.6,
+      "maxTabs": 38
+    },
+    {
+      "date": "2026-10-27",
+      "activeHours": 7.57,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 14711,
+      "clicks": 5566,
+      "distMeters": 265.4,
+      "scrollMeters": 556.2,
+      "maxTabs": 38
+    },
+    {
+      "date": "2026-10-28",
+      "activeHours": 8.33,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 20725,
+      "clicks": 5505,
+      "distMeters": 250.9,
+      "scrollMeters": 582.0,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-10-29",
+      "activeHours": 8.27,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 12211,
+      "clicks": 5496,
+      "distMeters": 241.8,
+      "scrollMeters": 532.5,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-10-30",
+      "activeHours": 6.67,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 6324,
+      "clicks": 4864,
+      "distMeters": 216.7,
+      "scrollMeters": 566.1,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-10-31",
+      "activeHours": 4.41,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 3519,
+      "clicks": 2930,
+      "distMeters": 143.2,
+      "scrollMeters": 158.1,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-11-01",
+      "activeHours": 4.05,
+      "topMacro": 5,
+      "topItem": "哔哩哔哩",
+      "presses": 3322,
+      "clicks": 3056,
+      "distMeters": 130.7,
+      "scrollMeters": 186.9,
+      "maxTabs": 39
+    },
+    {
+      "date": "2026-11-02",
+      "activeHours": 8.56,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 16397,
+      "clicks": 6771,
+      "distMeters": 319.0,
+      "scrollMeters": 843.8,
+      "maxTabs": 41
+    },
+    {
+      "date": "2026-11-03",
+      "activeHours": 7.94,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 12702,
+      "clicks": 5381,
+      "distMeters": 243.2,
+      "scrollMeters": 695.4,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-11-04",
+      "activeHours": 8.77,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 16138,
+      "clicks": 7232,
+      "distMeters": 332.0,
+      "scrollMeters": 653.9,
+      "maxTabs": 39
+    },
+    {
+      "date": "2026-11-05",
+      "activeHours": 8.61,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 18462,
+      "clicks": 5255,
+      "distMeters": 231.2,
+      "scrollMeters": 563.3,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-11-06",
+      "activeHours": 5.65,
+      "topMacro": 7,
+      "topItem": "VS Code",
+      "presses": 10325,
+      "clicks": 4453,
+      "distMeters": 203.3,
+      "scrollMeters": 357.6,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-11-07",
+      "activeHours": 6.5,
+      "topMacro": 7,
+      "topItem": "耳虫日记",
+      "presses": 7638,
+      "clicks": 4847,
+      "distMeters": 234.7,
+      "scrollMeters": 347.6,
+      "maxTabs": 49
+    },
+    {
+      "date": "2026-11-08",
+      "activeHours": 4.7,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 3992,
+      "clicks": 4686,
+      "distMeters": 187.2,
+      "scrollMeters": 159.7,
+      "maxTabs": 41
+    },
+    {
+      "date": "2026-11-09",
+      "activeHours": 10.41,
+      "topMacro": 1,
+      "topItem": "PowerPoint",
+      "presses": 14120,
+      "clicks": 8896,
+      "distMeters": 385.9,
+      "scrollMeters": 733.5,
+      "maxTabs": 38
+    },
+    {
+      "date": "2026-11-10",
+      "activeHours": 6.73,
+      "topMacro": 8,
+      "topItem": "masterduel",
+      "presses": 5728,
+      "clicks": 5523,
+      "distMeters": 215.8,
+      "scrollMeters": 361.9,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-11-11",
+      "activeHours": 7.13,
+      "topMacro": 1,
+      "topItem": "mpv",
+      "presses": 8774,
+      "clicks": 4891,
+      "distMeters": 211.1,
+      "scrollMeters": 364.2,
+      "maxTabs": 43
+    },
+    {
+      "date": "2026-11-12",
+      "activeHours": 9.88,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 8416,
+      "clicks": 8595,
+      "distMeters": 343.5,
+      "scrollMeters": 434.0,
+      "maxTabs": 38
+    },
+    {
+      "date": "2026-11-13",
+      "activeHours": 7.08,
+      "topMacro": 2,
+      "topItem": "水源社区",
+      "presses": 4137,
+      "clicks": 5966,
+      "distMeters": 247.5,
+      "scrollMeters": 353.4,
+      "maxTabs": 41
+    },
+    {
+      "date": "2026-11-14",
+      "activeHours": 2.92,
+      "topMacro": 4,
+      "topItem": "水源社区",
+      "presses": 979,
+      "clicks": 2231,
+      "distMeters": 98.4,
+      "scrollMeters": 104.4,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-11-15",
+      "activeHours": 4.94,
+      "topMacro": 4,
+      "topItem": "MDPro3",
+      "presses": 2891,
+      "clicks": 4672,
+      "distMeters": 201.7,
+      "scrollMeters": 245.8,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-11-16",
+      "activeHours": 7.24,
+      "topMacro": 1,
+      "topItem": "Gemini",
+      "presses": 12638,
+      "clicks": 6393,
+      "distMeters": 272.7,
+      "scrollMeters": 532.2,
+      "maxTabs": 50
+    },
+    {
+      "date": "2026-11-17",
+      "activeHours": 9.64,
+      "topMacro": 1,
+      "topItem": "VS Code",
+      "presses": 14052,
+      "clicks": 10137,
+      "distMeters": 441.0,
+      "scrollMeters": 875.8,
+      "maxTabs": 43
+    },
+    {
+      "date": "2026-11-18",
+      "activeHours": 8.82,
+      "topMacro": 1,
+      "topItem": "QQ",
+      "presses": 14224,
+      "clicks": 8167,
+      "distMeters": 373.0,
+      "scrollMeters": 741.3,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-11-19",
+      "activeHours": 9.6,
+      "topMacro": 2,
+      "topItem": "哔哩哔哩",
+      "presses": 9449,
+      "clicks": 9269,
+      "distMeters": 393.0,
+      "scrollMeters": 525.0,
+      "maxTabs": 43
+    },
+    {
+      "date": "2026-11-20",
+      "activeHours": 8.69,
+      "topMacro": 1,
+      "topItem": "Gemini",
+      "presses": 7433,
+      "clicks": 6970,
+      "distMeters": 296.2,
+      "scrollMeters": 418.8,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-11-21",
+      "activeHours": 3.62,
+      "topMacro": 2,
+      "topItem": "mpv",
+      "presses": 2958,
+      "clicks": 2475,
+      "distMeters": 88.3,
+      "scrollMeters": 118.2,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-11-22",
+      "activeHours": 7.99,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 11597,
+      "clicks": 9353,
+      "distMeters": 406.6,
+      "scrollMeters": 219.9,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-11-23",
+      "activeHours": 8.92,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 11154,
+      "clicks": 7268,
+      "distMeters": 328.6,
+      "scrollMeters": 431.6,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-11-24",
+      "activeHours": 8.85,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 6862,
+      "clicks": 9815,
+      "distMeters": 473.4,
+      "scrollMeters": 281.6,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-11-25",
+      "activeHours": 10.88,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 11572,
+      "clicks": 10063,
+      "distMeters": 472.0,
+      "scrollMeters": 562.7,
+      "maxTabs": 40
+    },
+    {
+      "date": "2026-11-26",
+      "activeHours": 9.41,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 9844,
+      "clicks": 8683,
+      "distMeters": 379.3,
+      "scrollMeters": 344.2,
+      "maxTabs": 39
+    },
+    {
+      "date": "2026-11-27",
+      "activeHours": 5.59,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 2431,
+      "clicks": 5951,
+      "distMeters": 175.8,
+      "scrollMeters": 153.0,
+      "maxTabs": 32
+    },
+    {
+      "date": "2026-11-28",
+      "activeHours": 7.47,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 4511,
+      "clicks": 6280,
+      "distMeters": 278.3,
+      "scrollMeters": 165.2,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-11-29",
+      "activeHours": 4.47,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2422,
+      "clicks": 3812,
+      "distMeters": 161.3,
+      "scrollMeters": 176.3,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-11-30",
+      "activeHours": 11.05,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 10037,
+      "clicks": 7958,
+      "distMeters": 339.8,
+      "scrollMeters": 418.7,
+      "maxTabs": 45
+    },
+    {
+      "date": "2026-12-01",
+      "activeHours": 7.0,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 5754,
+      "clicks": 5746,
+      "distMeters": 266.5,
+      "scrollMeters": 337.2,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-12-02",
+      "activeHours": 10.73,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 12007,
+      "clicks": 10070,
+      "distMeters": 458.6,
+      "scrollMeters": 623.7,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-12-03",
+      "activeHours": 9.94,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 10417,
+      "clicks": 8436,
+      "distMeters": 329.8,
+      "scrollMeters": 473.0,
+      "maxTabs": 36
+    },
+    {
+      "date": "2026-12-04",
+      "activeHours": 4.03,
+      "topMacro": 8,
+      "topItem": "WeChatAppEx",
+      "presses": 3186,
+      "clicks": 3201,
+      "distMeters": 141.5,
+      "scrollMeters": 171.7,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-12-05",
+      "activeHours": 8.62,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 2662,
+      "clicks": 7267,
+      "distMeters": 320.9,
+      "scrollMeters": 113.6,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-12-06",
+      "activeHours": 7.09,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 1711,
+      "clicks": 6365,
+      "distMeters": 284.0,
+      "scrollMeters": 116.7,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-12-07",
+      "activeHours": 6.47,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 8894,
+      "clicks": 7194,
+      "distMeters": 276.3,
+      "scrollMeters": 129.6,
+      "maxTabs": 32
+    },
+    {
+      "date": "2026-12-08",
+      "activeHours": 11.19,
+      "topMacro": 7,
+      "topItem": "明日方舟",
+      "presses": 13751,
+      "clicks": 9820,
+      "distMeters": 459.0,
+      "scrollMeters": 609.0,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-12-09",
+      "activeHours": 10.08,
+      "topMacro": 4,
+      "topItem": "水源社区",
+      "presses": 15460,
+      "clicks": 8251,
+      "distMeters": 348.0,
+      "scrollMeters": 542.9,
+      "maxTabs": 30
+    },
+    {
+      "date": "2026-12-10",
+      "activeHours": 10.46,
+      "topMacro": 4,
+      "topItem": "哔哩哔哩",
+      "presses": 10936,
+      "clicks": 9128,
+      "distMeters": 344.1,
+      "scrollMeters": 501.3,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-12-11",
+      "activeHours": 8.07,
+      "topMacro": 4,
+      "topItem": "VS Code",
+      "presses": 8115,
+      "clicks": 4611,
+      "distMeters": 189.2,
+      "scrollMeters": 220.4,
+      "maxTabs": 29
+    },
+    {
+      "date": "2026-12-12",
+      "activeHours": 6.94,
+      "topMacro": 4,
+      "topItem": "Pupa",
+      "presses": 2170,
+      "clicks": 6692,
+      "distMeters": 228.3,
+      "scrollMeters": 199.3,
+      "maxTabs": 29
+    },
+    {
+      "date": "2026-12-13",
+      "activeHours": 8.75,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 4114,
+      "clicks": 6525,
+      "distMeters": 301.8,
+      "scrollMeters": 235.5,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-12-14",
+      "activeHours": 5.23,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 9620,
+      "clicks": 4559,
+      "distMeters": 265.8,
+      "scrollMeters": 156.9,
+      "maxTabs": 32
+    },
+    {
+      "date": "2026-12-15",
+      "activeHours": 10.87,
+      "topMacro": 4,
+      "topItem": "Portal",
+      "presses": 47042,
+      "clicks": 7457,
+      "distMeters": 879.6,
+      "scrollMeters": 322.7,
+      "maxTabs": 31
+    },
+    {
+      "date": "2026-12-16",
+      "activeHours": 11.44,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 15574,
+      "clicks": 10466,
+      "distMeters": 450.5,
+      "scrollMeters": 536.6,
+      "maxTabs": 33
+    },
+    {
+      "date": "2026-12-17",
+      "activeHours": 6.68,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 4990,
+      "clicks": 5232,
+      "distMeters": 220.5,
+      "scrollMeters": 331.1,
+      "maxTabs": 31
+    },
+    {
+      "date": "2026-12-18",
+      "activeHours": 5.45,
+      "topMacro": 4,
+      "topItem": "masterduel",
+      "presses": 2490,
+      "clicks": 5476,
+      "distMeters": 192.6,
+      "scrollMeters": 192.4,
+      "maxTabs": 29
+    },
+    {
+      "date": "2026-12-19",
+      "activeHours": 5.95,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 3295,
+      "clicks": 5637,
+      "distMeters": 237.9,
+      "scrollMeters": 184.5,
+      "maxTabs": 28
+    },
+    {
+      "date": "2026-12-20",
+      "activeHours": 8.49,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 9299,
+      "clicks": 7060,
+      "distMeters": 355.4,
+      "scrollMeters": 242.9,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-12-21",
+      "activeHours": 3.74,
+      "topMacro": 4,
+      "topItem": "mpv",
+      "presses": 2284,
+      "clicks": 2540,
+      "distMeters": 129.3,
+      "scrollMeters": 122.0,
+      "maxTabs": 31
+    },
+    {
+      "date": "2026-12-22",
+      "activeHours": 8.1,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 3198,
+      "clicks": 8731,
+      "distMeters": 375.5,
+      "scrollMeters": 219.3,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-12-23",
+      "activeHours": 6.82,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 1534,
+      "clicks": 6770,
+      "distMeters": 317.8,
+      "scrollMeters": 188.5,
+      "maxTabs": 31
+    },
+    {
+      "date": "2026-12-24",
+      "activeHours": 7.61,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 3951,
+      "clicks": 7137,
+      "distMeters": 360.0,
+      "scrollMeters": 298.2,
+      "maxTabs": 30
+    },
+    {
+      "date": "2026-12-25",
+      "activeHours": 7.61,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 6766,
+      "clicks": 7424,
+      "distMeters": 329.9,
+      "scrollMeters": 393.7,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-12-26",
+      "activeHours": 5.14,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 3654,
+      "clicks": 4860,
+      "distMeters": 225.9,
+      "scrollMeters": 135.1,
+      "maxTabs": 28
+    },
+    {
+      "date": "2026-12-27",
+      "activeHours": 6.31,
+      "topMacro": 7,
+      "topItem": "Gemini",
+      "presses": 9424,
+      "clicks": 3797,
+      "distMeters": 167.8,
+      "scrollMeters": 303.3,
+      "maxTabs": 34
+    },
+    {
+      "date": "2026-12-28",
+      "activeHours": 5.41,
+      "topMacro": 1,
+      "topItem": "哔哩哔哩",
+      "presses": 3356,
+      "clicks": 4397,
+      "distMeters": 192.9,
+      "scrollMeters": 229.1,
+      "maxTabs": 32
+    },
+    {
+      "date": "2026-12-29",
+      "activeHours": 9.39,
+      "topMacro": 4,
+      "topItem": "水源社区",
+      "presses": 8263,
+      "clicks": 6978,
+      "distMeters": 349.3,
+      "scrollMeters": 379.4,
+      "maxTabs": 37
+    },
+    {
+      "date": "2026-12-30",
+      "activeHours": 4.84,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 2851,
+      "clicks": 3651,
+      "distMeters": 159.8,
+      "scrollMeters": 206.7,
+      "maxTabs": 35
+    },
+    {
+      "date": "2026-12-31",
+      "activeHours": 9.45,
+      "topMacro": 4,
+      "topItem": "明日方舟",
+      "presses": 15079,
+      "clicks": 6858,
+      "distMeters": 303.2,
+      "scrollMeters": 456.1,
+      "maxTabs": 39
+    }
+  ],
+  "macroGroups": [
+    {
+      "id": 1,
+      "label": "Comms",
+      "color": "#67E8F9",
+      "is_uncategorized": false,
+      "is_parent": true,
+      "parent_id": null
+    },
+    {
+      "id": 2,
+      "label": "Media",
+      "color": "#F87171",
+      "is_uncategorized": false,
+      "is_parent": true,
+      "parent_id": null
+    },
+    {
+      "id": 3,
+      "label": "Work",
+      "color": "#4ADE80",
+      "is_uncategorized": false,
+      "is_parent": true,
+      "parent_id": null
+    },
+    {
+      "id": 4,
+      "label": "Games",
+      "color": "#FB923C",
+      "is_uncategorized": false,
+      "is_parent": false,
+      "parent_id": 2
+    },
+    {
+      "id": 5,
+      "label": "Video",
+      "color": "#F87171",
+      "is_uncategorized": false,
+      "is_parent": false,
+      "parent_id": 2
+    },
+    {
+      "id": 6,
+      "label": "Anime",
+      "color": "#2dd4bf",
+      "is_uncategorized": false,
+      "is_parent": false,
+      "parent_id": 2
+    },
+    {
+      "id": 7,
+      "label": "Programming",
+      "color": "#818cf8",
+      "is_uncategorized": false,
+      "is_parent": false,
+      "parent_id": 3
+    },
+    {
+      "id": 8,
+      "label": "Uncategorized",
+      "color": "#CCC",
+      "is_uncategorized": true,
+      "is_parent": false,
+      "parent_id": null
+    }
+  ],
+  "macroPie": [
+    {
+      "id": 1,
+      "name": "Comms",
+      "color": "#67E8F9",
+      "hours": 456.5
+    },
+    {
+      "id": 2,
+      "name": "Media",
+      "color": "#F87171",
+      "hours": 269.1
+    },
+    {
+      "id": 3,
+      "name": "Work",
+      "color": "#4ADE80",
+      "hours": 56.2
+    },
+    {
+      "id": 4,
+      "name": "Games",
+      "color": "#FB923C",
+      "hours": 696.0
+    },
+    {
+      "id": 5,
+      "name": "Video",
+      "color": "#F87171",
+      "hours": 455.1
+    },
+    {
+      "id": 6,
+      "name": "Anime",
+      "color": "#2dd4bf",
+      "hours": 280.9
+    },
+    {
+      "id": 7,
+      "name": "Programming",
+      "color": "#818cf8",
+      "hours": 275.0
+    },
+    {
+      "id": 8,
+      "name": "Uncategorized",
+      "color": "#CCC",
+      "hours": 222.8
+    }
+  ],
+  "monthlyStream": [
+    {
+      "id": 1,
+      "name": "Comms",
+      "color": "#67E8F9",
+      "data": [
+        32.2,
+        17.2,
+        40.2,
+        39.5,
+        35.5,
+        37.0,
+        50.1,
+        20.0,
+        51.8,
+        53.5,
+        44.3,
+        35.2
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Media",
+      "color": "#F87171",
+      "data": [
+        25.1,
+        8.7,
+        25.1,
+        21.8,
+        19.9,
+        24.3,
+        35.1,
+        10.0,
+        19.4,
+        20.9,
+        31.8,
+        27.0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Work",
+      "color": "#4ADE80",
+      "data": [
+        5.5,
+        0.3,
+        3.4,
+        8.5,
+        7.4,
+        7.6,
+        0.3,
+        3.0,
+        5.3,
+        3.1,
+        6.0,
+        5.8
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Games",
+      "color": "#FB923C",
+      "data": [
+        86.8,
+        46.7,
+        62.6,
+        76.8,
+        71.0,
+        68.8,
+        49.2,
+        27.6,
+        41.9,
+        26.3,
+        51.8,
+        86.6
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Video",
+      "color": "#F87171",
+      "data": [
+        47.8,
+        26.3,
+        50.5,
+        49.0,
+        41.9,
+        57.0,
+        40.9,
+        30.1,
+        27.3,
+        30.3,
+        26.9,
+        27.2
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Anime",
+      "color": "#2dd4bf",
+      "data": [
+        23.1,
+        20.8,
+        42.8,
+        23.3,
+        33.0,
+        30.4,
+        24.6,
+        9.4,
+        23.7,
+        21.2,
+        16.0,
+        12.8
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Programming",
+      "color": "#818cf8",
+      "data": [
+        31.1,
+        4.5,
+        32.8,
+        25.3,
+        12.3,
+        3.0,
+        45.2,
+        8.0,
+        20.7,
+        38.6,
+        28.4,
+        25.0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Uncategorized",
+      "color": "#CCC",
+      "data": [
+        14.6,
+        7.9,
+        26.8,
+        21.5,
+        21.0,
+        24.0,
+        23.7,
+        8.9,
+        20.0,
+        14.9,
+        21.1,
+        18.3
+      ]
+    }
+  ],
+  "hourlyTide": [
+    {
+      "id": 1,
+      "name": "Comms",
+      "color": "#67E8F9",
+      "data": [
+        0.7,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6,
+        22.3,
+        30.4,
+        37.6,
+        41.0,
+        18.2,
+        21.3,
+        32.1,
+        39.6,
+        41.8,
+        32.9,
+        18.5,
+        17.7,
+        21.9,
+        27.4,
+        26.7,
+        23.4,
+        2.2
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Media",
+      "color": "#F87171",
+      "data": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        20.2,
+        17.5,
+        13.5,
+        16.6,
+        11.1,
+        15.3,
+        18.0,
+        18.2,
+        18.4,
+        18.6,
+        15.5,
+        17.0,
+        13.3,
+        15.6,
+        20.2,
+        17.9,
+        1.6
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Work",
+      "color": "#4ADE80",
+      "data": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        1.6,
+        4.7,
+        6.3,
+        3.0,
+        2.4,
+        5.7,
+        9.2,
+        6.7,
+        4.8,
+        1.8,
+        1.7,
+        1.8,
+        1.8,
+        2.3,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Games",
+      "color": "#FB923C",
+      "data": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.4,
+        49.5,
+        80.4,
+        44.9,
+        41.4,
+        17.3,
+        28.1,
+        37.2,
+        52.4,
+        57.5,
+        49.4,
+        23.5,
+        45.2,
+        40.1,
+        43.6,
+        51.2,
+        27.3,
+        3.7
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Video",
+      "color": "#F87171",
+      "data": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4,
+        9.2,
+        23.6,
+        20.3,
+        23.7,
+        16.3,
+        28.8,
+        23.4,
+        19.4,
+        17.8,
+        28.8,
+        26.8,
+        51.0,
+        43.8,
+        37.3,
+        45.5,
+        36.5,
+        2.4
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Anime",
+      "color": "#2dd4bf",
+      "data": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        2.1,
+        8.2,
+        14.8,
+        11.3,
+        5.6,
+        12.7,
+        20.5,
+        15.3,
+        14.8,
+        10.8,
+        8.1,
+        18.8,
+        35.1,
+        43.2,
+        49.5,
+        9.1,
+        0.8
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Programming",
+      "color": "#818cf8",
+      "data": [
+        0.4,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3,
+        5.2,
+        6.1,
+        23.3,
+        30.1,
+        10.3,
+        16.7,
+        28.9,
+        35.4,
+        33.4,
+        26.9,
+        12.5,
+        11.0,
+        10.0,
+        11.7,
+        7.3,
+        4.0,
+        1.5
+      ]
+    }
+  ],
+  "monthlyInput": [
+    {
+      "pressesWan": 72.46,
+      "clicksWan": 23.7,
+      "distKm": 8.17,
+      "scrollM": 12565.2
+    },
+    {
+      "pressesWan": 14.22,
+      "clicksWan": 9.69,
+      "distKm": 3.89,
+      "scrollM": 6077.9
+    },
+    {
+      "pressesWan": 59.76,
+      "clicksWan": 24.29,
+      "distKm": 11.4,
+      "scrollM": 15868.0
+    },
+    {
+      "pressesWan": 69.81,
+      "clicksWan": 23.4,
+      "distKm": 9.91,
+      "scrollM": 15419.4
+    },
+    {
+      "pressesWan": 23.95,
+      "clicksWan": 21.46,
+      "distKm": 9.45,
+      "scrollM": 13623.9
+    },
+    {
+      "pressesWan": 26.0,
+      "clicksWan": 20.69,
+      "distKm": 8.62,
+      "scrollM": 11426.8
+    },
+    {
+      "pressesWan": 47.22,
+      "clicksWan": 18.21,
+      "distKm": 7.57,
+      "scrollM": 14860.4
+    },
+    {
+      "pressesWan": 15.28,
+      "clicksWan": 10.72,
+      "distKm": 4.2,
+      "scrollM": 5791.7
+    },
+    {
+      "pressesWan": 34.59,
+      "clicksWan": 13.66,
+      "distKm": 5.95,
+      "scrollM": 9600.0
+    },
+    {
+      "pressesWan": 29.46,
+      "clicksWan": 14.67,
+      "distKm": 6.6,
+      "scrollM": 12833.0
+    },
+    {
+      "pressesWan": 26.52,
+      "clicksWan": 19.5,
+      "distKm": 8.46,
+      "scrollM": 12369.9
+    },
+    {
+      "pressesWan": 25.18,
+      "clicksWan": 20.23,
+      "distKm": 9.46,
+      "scrollM": 9172.1
+    }
+  ],
+  "entities": [
+    {
+      "name": "哔哩哔哩",
+      "macroId": 5,
+      "activeHours": 418.7,
+      "afkHours": 424.6,
+      "afkRate": 50.3,
+      "kpm": 3.6,
+      "cpm": 4.1
+    },
+    {
+      "name": "Firefox",
+      "macroId": 1,
+      "activeHours": 378.3,
+      "afkHours": 66.5,
+      "afkRate": 14.9,
+      "kpm": 16.0,
+      "cpm": 8.5
+    },
+    {
+      "name": "masterduel",
+      "macroId": 4,
+      "activeHours": 289.8,
+      "afkHours": 12.9,
+      "afkRate": 4.2,
+      "kpm": 0.9,
+      "cpm": 29.1
+    },
+    {
+      "name": "mpv",
+      "macroId": 6,
+      "activeHours": 188.8,
+      "afkHours": 284.0,
+      "afkRate": 60.1,
+      "kpm": 6.0,
+      "cpm": 1.0
+    },
+    {
+      "name": "QQ",
+      "macroId": 8,
+      "activeHours": 185.1,
+      "afkHours": 75.1,
+      "afkRate": 28.9,
+      "kpm": 78.7,
+      "cpm": 12.2
+    },
+    {
+      "name": "水源社区",
+      "macroId": 2,
+      "activeHours": 181.5,
+      "afkHours": 37.1,
+      "afkRate": 17.0,
+      "kpm": 2.3,
+      "cpm": 7.1
+    },
+    {
+      "name": "VS Code",
+      "macroId": 7,
+      "activeHours": 161.9,
+      "afkHours": 27.9,
+      "afkRate": 14.7,
+      "kpm": 45.4,
+      "cpm": 8.8
+    },
+    {
+      "name": "文明VI",
+      "macroId": 4,
+      "activeHours": 75.6,
+      "afkHours": 4.4,
+      "afkRate": 5.4,
+      "kpm": 1.3,
+      "cpm": 25.8
+    },
+    {
+      "name": "明日方舟",
+      "macroId": 4,
+      "activeHours": 74.1,
+      "afkHours": 17.0,
+      "afkRate": 18.6,
+      "kpm": 1.2,
+      "cpm": 22.4
+    },
+    {
+      "name": "Gemini",
+      "macroId": 7,
+      "activeHours": 60.4,
+      "afkHours": 12.3,
+      "afkRate": 16.9,
+      "kpm": 51.8,
+      "cpm": 6.5
+    },
+    {
+      "name": "Danganronpa",
+      "macroId": 4,
+      "activeHours": 54.6,
+      "afkHours": 11.2,
+      "afkRate": 17.0,
+      "kpm": 131.8,
+      "cpm": 15.0
+    },
+    {
+      "name": "Syncplay",
+      "macroId": 6,
+      "activeHours": 53.0,
+      "afkHours": 3.9,
+      "afkRate": 6.9,
+      "kpm": 30.9,
+      "cpm": 0.6
+    },
+    {
+      "name": "资源管理器",
+      "macroId": 1,
+      "activeHours": 44.3,
+      "afkHours": 184.6,
+      "afkRate": 80.6,
+      "kpm": 13.8,
+      "cpm": 16.2
+    },
+    {
+      "name": "微信",
+      "macroId": 2,
+      "activeHours": 43.9,
+      "afkHours": 4.4,
+      "afkRate": 9.1,
+      "kpm": 66.1,
+      "cpm": 11.9
+    },
+    {
+      "name": "Bangumi",
+      "macroId": 6,
+      "activeHours": 38.4,
+      "afkHours": 26.8,
+      "afkRate": 41.1,
+      "kpm": 3.7,
+      "cpm": 14.8
+    },
+    {
+      "name": "YouTube",
+      "macroId": 5,
+      "activeHours": 35.5,
+      "afkHours": 46.3,
+      "afkRate": 56.6,
+      "kpm": 4.1,
+      "cpm": 4.5
+    },
+    {
+      "name": "欧卡2",
+      "macroId": 4,
+      "activeHours": 33.0,
+      "afkHours": 3.9,
+      "afkRate": 10.6,
+      "kpm": 119.9,
+      "cpm": 2.1
+    },
+    {
+      "name": "雀魂麻將",
+      "macroId": 4,
+      "activeHours": 32.9,
+      "afkHours": 0.4,
+      "afkRate": 1.1,
+      "kpm": 1.2,
+      "cpm": 20.3
+    },
+    {
+      "name": "eBaseball™: PRO SPIRIT",
+      "macroId": 4,
+      "activeHours": 26.4,
+      "afkHours": 0.0,
+      "afkRate": 0.0,
+      "kpm": 35.3,
+      "cpm": 21.1
+    },
+    {
+      "name": "PowerPoint",
+      "macroId": 8,
+      "activeHours": 20.2,
+      "afkHours": 2.0,
+      "afkRate": 8.9,
+      "kpm": 16.4,
+      "cpm": 13.5
+    },
+    {
+      "name": "Planet of Lana",
+      "macroId": 4,
+      "activeHours": 5.2,
+      "afkHours": 1.5,
+      "afkRate": 22.9,
+      "kpm": 544.9,
+      "cpm": 0.4
+    },
+    {
+      "name": "Human: Fall Flat",
+      "macroId": 4,
+      "activeHours": 3.7,
+      "afkHours": 1.2,
+      "afkRate": 23.7,
+      "kpm": 308.4,
+      "cpm": 8.8
+    },
+    {
+      "name": "Muse Dash",
+      "macroId": 4,
+      "activeHours": 13.2,
+      "afkHours": 0.1,
+      "afkRate": 0.9,
+      "kpm": 293.8,
+      "cpm": 3.3
+    },
+    {
+      "name": "Celeste",
+      "macroId": 4,
+      "activeHours": 6.3,
+      "afkHours": 0.0,
+      "afkRate": 0.0,
+      "kpm": 218.1,
+      "cpm": 0.1
+    }
+  ],
+  "firefox": {
+    "tabsTrend": [
+      {
+        "date": "2026-01-01",
+        "avgTabs": 4.9,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-01-02",
+        "avgTabs": 4.8,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-01-03",
+        "avgTabs": 5.2,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-01-04",
+        "avgTabs": 5.0,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-01-05",
+        "avgTabs": 6.5,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-01-06",
+        "avgTabs": 6.2,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-01-07",
+        "avgTabs": 6.1,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-01-08",
+        "avgTabs": 5.6,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-01-09",
+        "avgTabs": 5.6,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-01-10",
+        "avgTabs": 5.6,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-11",
+        "avgTabs": 4.8,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-01-12",
+        "avgTabs": 5.4,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-01-13",
+        "avgTabs": 5.1,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-14",
+        "avgTabs": 4.4,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-15",
+        "avgTabs": 7.8,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-01-16",
+        "avgTabs": 5.5,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-17",
+        "avgTabs": 6.2,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-01-18",
+        "avgTabs": 6.4,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-01-19",
+        "avgTabs": 7.2,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-01-20",
+        "avgTabs": 5.7,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-01-21",
+        "avgTabs": 5.5,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-01-22",
+        "avgTabs": 4.8,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-01-23",
+        "avgTabs": 4.6,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-01-24",
+        "avgTabs": 5.1,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-01-25",
+        "avgTabs": 5.3,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-01-26",
+        "avgTabs": 6.7,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-01-27",
+        "avgTabs": 5.7,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-01-28",
+        "avgTabs": 5.7,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-29",
+        "avgTabs": 5.6,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-01-30",
+        "avgTabs": 4.3,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-01-31",
+        "avgTabs": 2.9,
+        "maxTabs": 7
+      },
+      {
+        "date": "2026-02-01",
+        "avgTabs": 3.6,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-02-02",
+        "avgTabs": 3.2,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-02-03",
+        "avgTabs": 35.9,
+        "maxTabs": 53
+      },
+      {
+        "date": "2026-02-04",
+        "avgTabs": 4.8,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-02-05",
+        "avgTabs": 4.0,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-02-06",
+        "avgTabs": 4.0,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-02-07",
+        "avgTabs": 3.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-02-08",
+        "avgTabs": 3.9,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-02-09",
+        "avgTabs": 4.2,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-02-10",
+        "avgTabs": 3.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-02-11",
+        "avgTabs": 3.1,
+        "maxTabs": 7
+      },
+      {
+        "date": "2026-02-12",
+        "avgTabs": 2.1,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-02-13",
+        "avgTabs": 2.7,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-02-14",
+        "avgTabs": 2.9,
+        "maxTabs": 7
+      },
+      {
+        "date": "2026-02-15",
+        "avgTabs": 3.0,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-02-16",
+        "avgTabs": 2.5,
+        "maxTabs": 7
+      },
+      {
+        "date": "2026-02-17",
+        "avgTabs": 2.7,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-02-18",
+        "avgTabs": 2.6,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-02-19",
+        "avgTabs": 2.0,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-02-20",
+        "avgTabs": 2.5,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-02-21",
+        "avgTabs": 3.1,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-02-22",
+        "avgTabs": 3.6,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-02-23",
+        "avgTabs": 3.3,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-02-24",
+        "avgTabs": 2.5,
+        "maxTabs": 7
+      },
+      {
+        "date": "2026-02-25",
+        "avgTabs": 2.7,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-02-26",
+        "avgTabs": 4.7,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-02-27",
+        "avgTabs": 2.9,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-02-28",
+        "avgTabs": 2.5,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-03-01",
+        "avgTabs": 4.5,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-02",
+        "avgTabs": 5.3,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-03-03",
+        "avgTabs": 5.0,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-03-04",
+        "avgTabs": 3.3,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-03-05",
+        "avgTabs": 3.8,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-03-06",
+        "avgTabs": 4.4,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-03-07",
+        "avgTabs": 5.0,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-03-08",
+        "avgTabs": 6.2,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-03-09",
+        "avgTabs": 5.4,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-03-10",
+        "avgTabs": 3.4,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-03-11",
+        "avgTabs": 4.1,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-12",
+        "avgTabs": 3.8,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-03-13",
+        "avgTabs": 3.9,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-03-14",
+        "avgTabs": 4.7,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-15",
+        "avgTabs": 6.4,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-03-16",
+        "avgTabs": 5.5,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-03-17",
+        "avgTabs": 5.9,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-18",
+        "avgTabs": 5.3,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-19",
+        "avgTabs": 3.3,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-03-20",
+        "avgTabs": 3.3,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-03-21",
+        "avgTabs": 3.4,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-03-22",
+        "avgTabs": 4.8,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-03-23",
+        "avgTabs": 5.4,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-24",
+        "avgTabs": 4.7,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-03-25",
+        "avgTabs": 3.5,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-03-26",
+        "avgTabs": 6.1,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-03-27",
+        "avgTabs": 6.3,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-03-28",
+        "avgTabs": 6.8,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-29",
+        "avgTabs": 6.6,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-03-30",
+        "avgTabs": 6.2,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-03-31",
+        "avgTabs": 3.5,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-04-01",
+        "avgTabs": 4.6,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-02",
+        "avgTabs": 3.7,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-04-03",
+        "avgTabs": 3.6,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-04",
+        "avgTabs": 5.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-04-05",
+        "avgTabs": 5.2,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-04-06",
+        "avgTabs": 4.4,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-07",
+        "avgTabs": 5.1,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-04-08",
+        "avgTabs": 4.5,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-04-09",
+        "avgTabs": 5.4,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-04-10",
+        "avgTabs": 3.4,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-04-11",
+        "avgTabs": 3.7,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-04-12",
+        "avgTabs": 4.3,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-04-13",
+        "avgTabs": 3.4,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-04-14",
+        "avgTabs": 3.4,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-04-15",
+        "avgTabs": 3.0,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-04-16",
+        "avgTabs": 3.7,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-04-17",
+        "avgTabs": 4.1,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-04-18",
+        "avgTabs": 3.5,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-19",
+        "avgTabs": 4.9,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-04-20",
+        "avgTabs": 4.6,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-04-21",
+        "avgTabs": 4.4,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-22",
+        "avgTabs": 4.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-04-23",
+        "avgTabs": 3.3,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-04-24",
+        "avgTabs": 3.0,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-04-25",
+        "avgTabs": 3.2,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-04-26",
+        "avgTabs": 7.0,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-04-27",
+        "avgTabs": 4.7,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-04-28",
+        "avgTabs": 4.9,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-04-29",
+        "avgTabs": 4.7,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-04-30",
+        "avgTabs": 5.8,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-05-01",
+        "avgTabs": 3.8,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-05-02",
+        "avgTabs": 2.7,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-05-05",
+        "avgTabs": 2.4,
+        "maxTabs": 4
+      },
+      {
+        "date": "2026-05-06",
+        "avgTabs": 4.5,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-05-07",
+        "avgTabs": 4.5,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-05-08",
+        "avgTabs": 3.1,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-05-09",
+        "avgTabs": 4.7,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-10",
+        "avgTabs": 4.2,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-05-11",
+        "avgTabs": 3.6,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-05-12",
+        "avgTabs": 4.5,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-13",
+        "avgTabs": 3.4,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-05-14",
+        "avgTabs": 3.6,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-05-15",
+        "avgTabs": 4.7,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-05-16",
+        "avgTabs": 2.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-05-17",
+        "avgTabs": 3.4,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-05-18",
+        "avgTabs": 5.4,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-05-19",
+        "avgTabs": 7.0,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-05-20",
+        "avgTabs": 7.8,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-05-21",
+        "avgTabs": 10.4,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-05-22",
+        "avgTabs": 7.0,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-05-23",
+        "avgTabs": 5.8,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-05-24",
+        "avgTabs": 6.2,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-05-25",
+        "avgTabs": 5.6,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-05-26",
+        "avgTabs": 8.7,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-05-27",
+        "avgTabs": 6.9,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-28",
+        "avgTabs": 8.0,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-29",
+        "avgTabs": 7.1,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-30",
+        "avgTabs": 5.8,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-05-31",
+        "avgTabs": 3.4,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-06-01",
+        "avgTabs": 3.4,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-06-02",
+        "avgTabs": 3.7,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-06-03",
+        "avgTabs": 2.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-06-04",
+        "avgTabs": 3.2,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-05",
+        "avgTabs": 4.5,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-06-06",
+        "avgTabs": 3.2,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-06-07",
+        "avgTabs": 2.3,
+        "maxTabs": 5
+      },
+      {
+        "date": "2026-06-08",
+        "avgTabs": 3.5,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-09",
+        "avgTabs": 4.1,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-06-10",
+        "avgTabs": 2.6,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-11",
+        "avgTabs": 3.6,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-12",
+        "avgTabs": 3.1,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-13",
+        "avgTabs": 3.3,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-06-14",
+        "avgTabs": 2.8,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-06-15",
+        "avgTabs": 3.3,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-06-16",
+        "avgTabs": 2.5,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-06-17",
+        "avgTabs": 4.2,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-06-18",
+        "avgTabs": 4.6,
+        "maxTabs": 12
+      },
+      {
+        "date": "2026-06-19",
+        "avgTabs": 4.3,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-06-20",
+        "avgTabs": 3.4,
+        "maxTabs": 10
+      },
+      {
+        "date": "2026-06-21",
+        "avgTabs": 2.5,
+        "maxTabs": 9
+      },
+      {
+        "date": "2026-06-22",
+        "avgTabs": 2.8,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-06-23",
+        "avgTabs": 2.4,
+        "maxTabs": 6
+      },
+      {
+        "date": "2026-06-24",
+        "avgTabs": 3.7,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-06-25",
+        "avgTabs": 2.2,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-06-26",
+        "avgTabs": 2.6,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-06-27",
+        "avgTabs": 2.0,
+        "maxTabs": 4
+      },
+      {
+        "date": "2026-06-28",
+        "avgTabs": 2.7,
+        "maxTabs": 8
+      },
+      {
+        "date": "2026-06-29",
+        "avgTabs": 4.3,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-06-30",
+        "avgTabs": 2.9,
+        "maxTabs": 11
+      },
+      {
+        "date": "2026-07-01",
+        "avgTabs": 7.0,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-07-02",
+        "avgTabs": 7.6,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-07-03",
+        "avgTabs": 8.3,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-07-04",
+        "avgTabs": 6.7,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-07-05",
+        "avgTabs": 8.0,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-07-06",
+        "avgTabs": 8.6,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-07-07",
+        "avgTabs": 7.1,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-07-08",
+        "avgTabs": 7.2,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-07-09",
+        "avgTabs": 9.6,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-07-10",
+        "avgTabs": 7.9,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-07-11",
+        "avgTabs": 9.5,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-07-12",
+        "avgTabs": 9.0,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-07-13",
+        "avgTabs": 9.4,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-07-14",
+        "avgTabs": 9.4,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-07-15",
+        "avgTabs": 9.9,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-07-16",
+        "avgTabs": 9.2,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-07-17",
+        "avgTabs": 9.6,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-07-18",
+        "avgTabs": 11.0,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-07-19",
+        "avgTabs": 10.7,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-07-20",
+        "avgTabs": 8.5,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-07-21",
+        "avgTabs": 9.3,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-07-22",
+        "avgTabs": 10.0,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-07-23",
+        "avgTabs": 8.8,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-07-24",
+        "avgTabs": 8.9,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-07-25",
+        "avgTabs": 10.3,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-07-26",
+        "avgTabs": 10.5,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-07-27",
+        "avgTabs": 9.7,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-07-28",
+        "avgTabs": 11.2,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-07-29",
+        "avgTabs": 11.1,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-07-30",
+        "avgTabs": 10.7,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-07-31",
+        "avgTabs": 11.3,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-08-01",
+        "avgTabs": 10.9,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-08-02",
+        "avgTabs": 10.9,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-03",
+        "avgTabs": 12.6,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-08-04",
+        "avgTabs": 12.6,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-05",
+        "avgTabs": 13.5,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-08-06",
+        "avgTabs": 13.9,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-07",
+        "avgTabs": 13.4,
+        "maxTabs": 17
+      },
+      {
+        "date": "2026-08-08",
+        "avgTabs": 12.1,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-08-09",
+        "avgTabs": 11.2,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-08-10",
+        "avgTabs": 11.0,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-11",
+        "avgTabs": 12.1,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-08-12",
+        "avgTabs": 12.9,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-08-13",
+        "avgTabs": 12.8,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-08-14",
+        "avgTabs": 11.9,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-08-15",
+        "avgTabs": 11.3,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-16",
+        "avgTabs": 9.6,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-08-17",
+        "avgTabs": 11.1,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-08-18",
+        "avgTabs": 11.5,
+        "maxTabs": 18
+      },
+      {
+        "date": "2026-08-19",
+        "avgTabs": 11.1,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-08-20",
+        "avgTabs": 13.0,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-08-21",
+        "avgTabs": 12.1,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-08-22",
+        "avgTabs": 10.2,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-08-23",
+        "avgTabs": 9.7,
+        "maxTabs": 14
+      },
+      {
+        "date": "2026-08-24",
+        "avgTabs": 11.0,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-08-25",
+        "avgTabs": 12.1,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-08-26",
+        "avgTabs": 11.4,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-27",
+        "avgTabs": 9.3,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-08-28",
+        "avgTabs": 10.1,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-08-29",
+        "avgTabs": 9.2,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-08-30",
+        "avgTabs": 10.1,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-08-31",
+        "avgTabs": 8.4,
+        "maxTabs": 13
+      },
+      {
+        "date": "2026-09-01",
+        "avgTabs": 10.1,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-09-02",
+        "avgTabs": 10.2,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-09-03",
+        "avgTabs": 10.1,
+        "maxTabs": 15
+      },
+      {
+        "date": "2026-09-04",
+        "avgTabs": 11.4,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-09-05",
+        "avgTabs": 11.0,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-09-06",
+        "avgTabs": 10.6,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-09-07",
+        "avgTabs": 10.6,
+        "maxTabs": 16
+      },
+      {
+        "date": "2026-09-08",
+        "avgTabs": 13.8,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-09-09",
+        "avgTabs": 15.0,
+        "maxTabs": 27
+      },
+      {
+        "date": "2026-09-10",
+        "avgTabs": 14.6,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-09-11",
+        "avgTabs": 15.4,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-09-12",
+        "avgTabs": 16.1,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-09-13",
+        "avgTabs": 15.7,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-09-14",
+        "avgTabs": 16.9,
+        "maxTabs": 26
+      },
+      {
+        "date": "2026-09-15",
+        "avgTabs": 18.5,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-09-16",
+        "avgTabs": 19.2,
+        "maxTabs": 28
+      },
+      {
+        "date": "2026-09-17",
+        "avgTabs": 20.3,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-09-18",
+        "avgTabs": 18.7,
+        "maxTabs": 30
+      },
+      {
+        "date": "2026-09-19",
+        "avgTabs": 16.7,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-09-20",
+        "avgTabs": 18.8,
+        "maxTabs": 28
+      },
+      {
+        "date": "2026-09-21",
+        "avgTabs": 15.5,
+        "maxTabs": 26
+      },
+      {
+        "date": "2026-09-22",
+        "avgTabs": 14.6,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-09-23",
+        "avgTabs": 14.4,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-09-24",
+        "avgTabs": 15.2,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-09-25",
+        "avgTabs": 15.6,
+        "maxTabs": 19
+      },
+      {
+        "date": "2026-09-26",
+        "avgTabs": 16.7,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-09-27",
+        "avgTabs": 15.5,
+        "maxTabs": 26
+      },
+      {
+        "date": "2026-09-28",
+        "avgTabs": 15.6,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-09-29",
+        "avgTabs": 15.9,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-09-30",
+        "avgTabs": 15.4,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-10-01",
+        "avgTabs": 15.9,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-10-02",
+        "avgTabs": 16.7,
+        "maxTabs": 25
+      },
+      {
+        "date": "2026-10-03",
+        "avgTabs": 15.9,
+        "maxTabs": 21
+      },
+      {
+        "date": "2026-10-04",
+        "avgTabs": 15.7,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-10-05",
+        "avgTabs": 15.3,
+        "maxTabs": 20
+      },
+      {
+        "date": "2026-10-06",
+        "avgTabs": 16.3,
+        "maxTabs": 29
+      },
+      {
+        "date": "2026-10-07",
+        "avgTabs": 16.2,
+        "maxTabs": 29
+      },
+      {
+        "date": "2026-10-08",
+        "avgTabs": 14.8,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-10-09",
+        "avgTabs": 18.8,
+        "maxTabs": 24
+      },
+      {
+        "date": "2026-10-10",
+        "avgTabs": 16.9,
+        "maxTabs": 23
+      },
+      {
+        "date": "2026-10-11",
+        "avgTabs": 16.2,
+        "maxTabs": 26
+      },
+      {
+        "date": "2026-10-12",
+        "avgTabs": 15.5,
+        "maxTabs": 22
+      },
+      {
+        "date": "2026-10-13",
+        "avgTabs": 19.7,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-10-14",
+        "avgTabs": 23.9,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-10-15",
+        "avgTabs": 25.6,
+        "maxTabs": 31
+      },
+      {
+        "date": "2026-10-16",
+        "avgTabs": 27.0,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-10-17",
+        "avgTabs": 28.5,
+        "maxTabs": 32
+      },
+      {
+        "date": "2026-10-18",
+        "avgTabs": 27.6,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-10-19",
+        "avgTabs": 27.2,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-10-20",
+        "avgTabs": 29.2,
+        "maxTabs": 38
+      },
+      {
+        "date": "2026-10-21",
+        "avgTabs": 28.0,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-10-22",
+        "avgTabs": 28.2,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-10-23",
+        "avgTabs": 28.3,
+        "maxTabs": 40
+      },
+      {
+        "date": "2026-10-24",
+        "avgTabs": 30.4,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-10-25",
+        "avgTabs": 28.2,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-10-26",
+        "avgTabs": 30.5,
+        "maxTabs": 38
+      },
+      {
+        "date": "2026-10-27",
+        "avgTabs": 29.7,
+        "maxTabs": 38
+      },
+      {
+        "date": "2026-10-28",
+        "avgTabs": 29.5,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-10-29",
+        "avgTabs": 29.7,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-10-30",
+        "avgTabs": 29.1,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-10-31",
+        "avgTabs": 29.9,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-11-01",
+        "avgTabs": 29.2,
+        "maxTabs": 39
+      },
+      {
+        "date": "2026-11-02",
+        "avgTabs": 28.4,
+        "maxTabs": 41
+      },
+      {
+        "date": "2026-11-03",
+        "avgTabs": 29.9,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-11-04",
+        "avgTabs": 29.9,
+        "maxTabs": 39
+      },
+      {
+        "date": "2026-11-05",
+        "avgTabs": 31.0,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-11-06",
+        "avgTabs": 31.3,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-11-07",
+        "avgTabs": 33.2,
+        "maxTabs": 49
+      },
+      {
+        "date": "2026-11-08",
+        "avgTabs": 32.2,
+        "maxTabs": 41
+      },
+      {
+        "date": "2026-11-09",
+        "avgTabs": 32.0,
+        "maxTabs": 38
+      },
+      {
+        "date": "2026-11-10",
+        "avgTabs": 30.6,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-11-11",
+        "avgTabs": 30.6,
+        "maxTabs": 43
+      },
+      {
+        "date": "2026-11-12",
+        "avgTabs": 32.0,
+        "maxTabs": 38
+      },
+      {
+        "date": "2026-11-13",
+        "avgTabs": 31.6,
+        "maxTabs": 41
+      },
+      {
+        "date": "2026-11-14",
+        "avgTabs": 31.2,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-11-15",
+        "avgTabs": 31.4,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-11-16",
+        "avgTabs": 33.6,
+        "maxTabs": 50
+      },
+      {
+        "date": "2026-11-17",
+        "avgTabs": 32.9,
+        "maxTabs": 43
+      },
+      {
+        "date": "2026-11-18",
+        "avgTabs": 30.7,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-11-19",
+        "avgTabs": 28.9,
+        "maxTabs": 43
+      },
+      {
+        "date": "2026-11-20",
+        "avgTabs": 27.8,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-11-21",
+        "avgTabs": 28.0,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-11-22",
+        "avgTabs": 30.1,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-11-23",
+        "avgTabs": 27.5,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-11-24",
+        "avgTabs": 27.7,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-11-25",
+        "avgTabs": 28.4,
+        "maxTabs": 40
+      },
+      {
+        "date": "2026-11-26",
+        "avgTabs": 28.0,
+        "maxTabs": 39
+      },
+      {
+        "date": "2026-11-27",
+        "avgTabs": 27.6,
+        "maxTabs": 32
+      },
+      {
+        "date": "2026-11-28",
+        "avgTabs": 29.5,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-11-29",
+        "avgTabs": 26.9,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-11-30",
+        "avgTabs": 28.3,
+        "maxTabs": 45
+      },
+      {
+        "date": "2026-12-01",
+        "avgTabs": 27.4,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-12-02",
+        "avgTabs": 29.4,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-12-03",
+        "avgTabs": 27.9,
+        "maxTabs": 36
+      },
+      {
+        "date": "2026-12-04",
+        "avgTabs": 27.1,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-12-05",
+        "avgTabs": 29.5,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-12-06",
+        "avgTabs": 28.4,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-12-07",
+        "avgTabs": 28.9,
+        "maxTabs": 32
+      },
+      {
+        "date": "2026-12-08",
+        "avgTabs": 25.2,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-12-09",
+        "avgTabs": 24.7,
+        "maxTabs": 30
+      },
+      {
+        "date": "2026-12-10",
+        "avgTabs": 25.6,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-12-11",
+        "avgTabs": 24.2,
+        "maxTabs": 29
+      },
+      {
+        "date": "2026-12-12",
+        "avgTabs": 24.9,
+        "maxTabs": 29
+      },
+      {
+        "date": "2026-12-13",
+        "avgTabs": 24.6,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-12-14",
+        "avgTabs": 24.0,
+        "maxTabs": 32
+      },
+      {
+        "date": "2026-12-15",
+        "avgTabs": 24.8,
+        "maxTabs": 31
+      },
+      {
+        "date": "2026-12-16",
+        "avgTabs": 25.4,
+        "maxTabs": 33
+      },
+      {
+        "date": "2026-12-17",
+        "avgTabs": 25.8,
+        "maxTabs": 31
+      },
+      {
+        "date": "2026-12-18",
+        "avgTabs": 25.4,
+        "maxTabs": 29
+      },
+      {
+        "date": "2026-12-19",
+        "avgTabs": 24.8,
+        "maxTabs": 28
+      },
+      {
+        "date": "2026-12-20",
+        "avgTabs": 25.0,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-12-21",
+        "avgTabs": 25.2,
+        "maxTabs": 31
+      },
+      {
+        "date": "2026-12-22",
+        "avgTabs": 26.3,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-12-23",
+        "avgTabs": 26.4,
+        "maxTabs": 31
+      },
+      {
+        "date": "2026-12-24",
+        "avgTabs": 25.9,
+        "maxTabs": 30
+      },
+      {
+        "date": "2026-12-25",
+        "avgTabs": 26.6,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-12-26",
+        "avgTabs": 25.7,
+        "maxTabs": 28
+      },
+      {
+        "date": "2026-12-27",
+        "avgTabs": 27.6,
+        "maxTabs": 34
+      },
+      {
+        "date": "2026-12-28",
+        "avgTabs": 26.7,
+        "maxTabs": 32
+      },
+      {
+        "date": "2026-12-29",
+        "avgTabs": 27.8,
+        "maxTabs": 37
+      },
+      {
+        "date": "2026-12-30",
+        "avgTabs": 27.7,
+        "maxTabs": 35
+      },
+      {
+        "date": "2026-12-31",
+        "avgTabs": 29.1,
+        "maxTabs": 39
+      }
+    ],
+    "peakMoment": {
+      "maxTabs": 53,
+      "date": "2026-02-03",
+      "time": "14:11",
+      "title": "園原 杏里 エロ動画"
+    }
+  }
+}
